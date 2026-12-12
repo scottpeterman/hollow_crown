@@ -1,0 +1,684 @@
+[
+ {
+  "id": "garrick",
+  "name": "Garrick",
+  "title": "Blacksmith",
+  "door": "1",
+  "markup": 1.2,
+  "refuse_at": 75,
+  "refuse_text": "Garrick bars the forge door. \"Not you. Not any more.\"",
+  "store": {
+   "types": [
+    "weapon",
+    "armor",
+    "bow",
+    "ammo"
+   ],
+   "always": [
+    "arrow"
+   ],
+   "count": 14
+  },
+  "buys": [
+   "weapon",
+   "armor",
+   "bow",
+   "ammo",
+   "light"
+  ],
+  "services": [
+   "reforge",
+   "enchant_weapon",
+   "enchant_armor"
+  ],
+  "talk": [
+   {
+    "lines": [
+     "\"Arms and armour. Nothing fancy, but it holds.\"",
+     "",
+     "He looks at the letter in your hand and his jaw tightens.",
+     "\"Corvin Hale. Bought a lantern off me last spring. Never came back for the change.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 2
+    },
+    "lines": [
+     "\"You've been down to the city, then. I can smell it on you.\"",
+     "",
+     "\"My grandfather was a smith in Eldrath. Got out the winter it fell.",
+     "He never told us how. Only that he left something behind he shouldn't have.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 4
+    },
+    "lines": [
+     "\"The citadel. Grandfather's old regiment would have been there.\"",
+     "",
+     "\"If you find a pale sword, broken, bring it to me. He said our family",
+     "made it, and our family should be the ones to make it right.\""
+    ]
+   },
+   {
+    "cond": {
+     "flag": "has_broken_blade"
+    },
+    "lines": [
+     "He sees the broken blade in your pack and goes very still.",
+     "",
+     "\"That's it. That's the one. Give it here, and stoke the fire.\""
+    ]
+   },
+   {
+    "cond": {
+     "flag": "blade_reforged"
+    },
+    "lines": [
+     "\"Swing it well.\"",
+     "",
+     "\"Grandfather said it was made to cut a king loose from his crown.",
+     "Not to kill him. To set him free. Remember that, when you get there.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 6
+    },
+    "lines": [
+     "The forge burns all night now. Garrick does not sleep much.",
+     "",
+     "\"Sky's been wrong for a week. Darker every morning.\"",
+     "\"Whatever you're doing down there, do it faster.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_corruption": 50
+    },
+    "lines": [
+     "Garrick keeps the anvil between you and him.",
+     "",
+     "\"Your eyes. Something's wrong with your eyes.\""
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fenwick",
+  "name": "Fenwick",
+  "title": "Alchemist",
+  "door": "2",
+  "markup": 1.1,
+  "refuse_at": 75,
+  "refuse_text": "The shutters are closed. Through them: \"Go away. Please. Just go away.\"",
+  "alt": [
+   {
+    "cond": {
+     "min_act": 5
+    },
+    "name": "Tobin",
+    "title": "Apprentice Alchemist"
+   }
+  ],
+  "store": {
+   "types": [
+    "potion",
+    "scroll",
+    "wand"
+   ],
+   "always": [
+    "cure_light",
+    "cure_serious",
+    "phase_door",
+    "word_of_recall",
+    "light",
+    "identify",
+    "detect_life"
+   ],
+   "always_cond": {
+    "cure_serious": {
+     "min_act": 1
+    }
+   },
+   "count": 16
+  },
+  "buys": [
+   "potion",
+   "scroll",
+   "wand"
+  ],
+  "services": [
+   "recharge"
+  ],
+  "talk": [
+   {
+    "lines": [
+     "\"Potions! Scrolls! Everything a delver needs and several things they don't!\"",
+     "",
+     "\"Word of Recall, that's the one you want. Read it down there, and",
+     "you'll be back up here for supper. Read it up here, and back down you go.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 2
+    },
+    "lines": [
+     "\"Grave dust is selling, you know. People want it for charms.\"",
+     "",
+     "He lowers his voice. \"The gravedigger's been buying my sleeping draughts.",
+     "A lot of them. I don't think he's sleeping.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 3
+    },
+    "lines": [
+     "\"If you find a Black Ichor down there, don't drink it.\"",
+     "",
+     "\"I mean it. It'll heal you, it'll make you feel like a hero,",
+     "and then one morning you'll wake up and not be the one who's awake.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 5
+    },
+    "lines": [
+     "A nervous young man is behind the counter.",
+     "",
+     "\"Master Fenwick went down the mountain road three weeks ago.",
+     "Said he'd heard bells. I'm Tobin. I know most of the recipes. Most.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 6
+    },
+    "lines": [
+     "Tobin has nailed boards across the back door.",
+     "",
+     "\"Something tried the latch last night. It knew my name.\""
+    ]
+   }
+  ]
+ },
+ {
+  "id": "elara",
+  "name": "Sister Elara",
+  "title": "Healer",
+  "door": "3",
+  "markup": 1.0,
+  "store": {
+   "types": [
+    "potion"
+   ],
+   "always": [
+    "cure_light",
+    "cure_serious"
+   ],
+   "count": 6
+  },
+  "buys": [],
+  "services": [
+   "heal",
+   "purify"
+  ],
+  "talk": [
+   {
+    "lines": [
+     "\"Rest here as long as you need. The chapel is older than the village.\"",
+     "",
+     "\"If the darkness down there gets into you - and it will try -",
+     "come to me. I can draw it out, while there's still enough of you to hold onto.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 2
+    },
+    "lines": [
+     "\"You've seen the city. Then you know.\"",
+     "",
+     "\"The chapel keeps records the king wanted burned. When Aldren's",
+     "scholars made the crown, the winter began the same week.",
+     "The first dead got up before the first snow melted.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 3
+    },
+    "lines": [
+     "\"The crown was not made. It was found.\"",
+     "",
+     "\"The chapel records say the scholars brought up 'a ring of black iron",
+     "from beneath the lake, older than any hand'. They thought it was a relic.",
+     "It was a lock.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 5
+    },
+    "lines": [
+     "\"The Book of Names, if you have found it, is the most important",
+     "thing you will ever carry. Those are people. Not ghosts. People.\"",
+     "",
+     "\"Mira can read the court script. Let her give them their names back.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_corruption": 25
+    },
+    "lines": [
+     "Elara takes your hands and does not let go for a long moment.",
+     "",
+     "\"It's in you. Not deep yet. Let me help, before it is.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_corruption": 50
+    },
+    "lines": [
+     "Elara steps back from you, then makes herself step forward again.",
+     "",
+     "\"I can't heal what you're becoming. But I can still pull it out of you.",
+     "If you let me. Please let me.\""
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mira",
+  "name": "Mira",
+  "title": "Archivist",
+  "door": "4",
+  "markup": 1.15,
+  "store": {
+   "types": [
+    "book",
+    "scroll"
+   ],
+   "always": [
+    "magic_book_1",
+    "divine_book_1",
+    "nature_book_1",
+    "forbidden_book_1",
+    "magic_mapping"
+   ],
+   "always_cond": {
+    "forbidden_book_1": {
+     "class": [
+      "warlock"
+     ]
+    }
+   },
+   "count": 9
+  },
+  "buys": [
+   "book",
+   "scroll"
+  ],
+  "services": [
+   "translate",
+   "identify"
+  ],
+  "talk": [
+   {
+    "lines": [
+     "\"Bring me anything written. Anything. Journals, manuscripts, scraps.\"",
+     "",
+     "\"Half of Eldrath's history was burned on the king's orders.",
+     "The other half is down there, getting wet.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 2
+    },
+    "lines": [
+     "\"The court script is a nightmare, but I can read it.\"",
+     "",
+     "\"If you find records from the old city - lists, ledgers, anything with",
+     "names - bring them up. Names matter. You'll see why.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 3
+    },
+    "lines": [
+     "\"Pre-Eldrathi script. Down by the lake, you said?\"",
+     "",
+     "\"If you find anything carved, bring it. I've been waiting",
+     "my whole life for someone to bring me something carved.\""
+    ]
+   },
+   {
+    "cond": {
+     "flag": "scholar_rescued"
+    },
+    "lines": [
+     "Corvin Hale is asleep in a chair by Mira's fire, wrapped in three blankets.",
+     "",
+     "\"He talks in his sleep,\" Mira says. \"About a ritual. About fragments.",
+     "About not letting someone see the sky. Do you know what he means?\""
+    ]
+   },
+   {
+    "cond": {
+     "flag": "crown_origin_known"
+    },
+    "lines": [
+     "\"The crown is a lock. I keep coming back to that.\"",
+     "",
+     "\"If you destroy a lock without closing the door behind it,",
+     "you haven't won. You've just opened the door.\""
+    ]
+   },
+   {
+    "cond": {
+     "flag": "ritual_known"
+    },
+    "lines": [
+     "\"You have the ritual. Then all that's left is to go and do it.\"",
+     "",
+     "She hesitates. \"Come back. I'd like to write down how it ends.\""
+    ]
+   }
+  ]
+ },
+ {
+  "id": "osric",
+  "name": "Osric",
+  "title": "Retired Soldier",
+  "door": "5",
+  "markup": 1.0,
+  "services": [
+   "train"
+  ],
+  "talk": [
+   {
+    "lines": [
+     "\"Thirty years in the border guard and I've never seen a dead man walk.\"",
+     "",
+     "\"Haven't seen one yet, I should say. I've heard them.",
+     "Gold and sweat, and I'll make you stronger. One lesson at a time.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 2
+    },
+    "lines": [
+     "\"Fighting the dead's not like fighting men. They don't flinch,",
+     "they don't tire, they don't stop because they're hurt.\"",
+     "",
+     "\"Neither should you.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 4
+    },
+    "lines": [
+     "\"The Ashen Legion. My old captain used to tell stories about them.\"",
+     "",
+     "\"Said they'd follow anyone carrying the royal seal. If you've got it,",
+     "show it. Better to march with an army than through one.\""
+    ]
+   },
+   {
+    "cond": {
+     "flag": "legion_truce"
+    },
+    "lines": [
+     "\"You marched with the Legion. Ha! The old captain would've given his",
+     "left arm to see that.\""
+    ]
+   },
+   {
+    "cond": {
+     "flag": "legion_betrayed"
+    },
+    "lines": [
+     "\"You turned on the Legion?\"",
+     "",
+     "He's quiet for a while. \"Soldiers remember that. Even dead ones.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 6
+    },
+    "lines": [
+     "Osric is sharpening an old sword on the porch, every night now.",
+     "",
+     "\"If it comes up out of that mountain, I'll be on the road.",
+     "Somebody should be.\""
+    ]
+   }
+  ]
+ },
+ {
+  "id": "wanderer",
+  "name": "The Wanderer",
+  "title": "Traveller",
+  "door": "6",
+  "markup": 2.0,
+  "store": {
+   "types": [
+    "weapon",
+    "armor",
+    "ring",
+    "amulet",
+    "wand",
+    "potion",
+    "bow"
+   ],
+   "count": 4,
+   "good": true
+  },
+  "buys": [
+   "ring",
+   "amulet",
+   "wand"
+  ],
+  "talk": [
+   {
+    "lines": [
+     "A hooded figure by the hearth of the inn. You never see them arrive.",
+     "",
+     "\"A crown is a promise made to the dead. Ask what this one promised.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 2,
+     "not_flag": "has_book_of_names"
+    },
+    "lines": [
+     "\"The queen keeps a book. Every name in it is a door someone",
+     "is still waiting behind.\""
+    ]
+   },
+   {
+    "cond": {
+     "flag": "has_book_of_names",
+     "not_flag": "names_translated"
+    },
+    "lines": [
+     "\"A name no one can read is a name no one can say.",
+     "Take the book to the woman with the ink-stained hands.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 3,
+     "not_flag": "crown_origin_known"
+    },
+    "lines": [
+     "\"The lake remembers who built the lock. Read what it remembers.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 4,
+     "not_flag": "blade_reforged"
+    },
+    "lines": [
+     "\"A blade broken by a betrayer can be mended by a grandson.",
+     "Without it, nothing you strike will let go of the king.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 5,
+     "not_flag": "frag3"
+    },
+    "lines": [
+     "\"Three pieces of a seal, among those who cannot die.",
+     "Look in the cells the Warden watches most closely.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 6,
+     "not_flag": "ritual_known"
+    },
+    "lines": [
+     "\"To close a door you must know how it was shut the first time.",
+     "The herald carries the instructions. Take them from it.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_corruption": 25
+    },
+    "lines": [
+     "The Wanderer looks at you for a long time.",
+     "",
+     "\"It knows your name now. A seal held by someone the Hollow knows",
+     "must be held from the inside. Remember that, when you choose how much to take.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_corruption": 75
+    },
+    "lines": [
+     "\"You are already wearing it. You just haven't seen it yet.\""
+    ]
+   },
+   {
+    "cond": {
+     "flags": [
+      "names_translated",
+      "blade_reforged",
+      "ritual_known"
+     ],
+     "max_corruption": 25
+    },
+    "lines": [
+     "The Wanderer smiles, for the first time.",
+     "",
+     "\"You have everything a dawn needs. Go and make one.\""
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gravedigger",
+  "name": "The Gravedigger",
+  "title": "Keeper of the Graveyard",
+  "door": "7",
+  "markup": 1.0,
+  "store": {
+   "types": [
+    "light",
+    "scroll"
+   ],
+   "always": [
+    "lantern",
+    "trap_detection"
+   ],
+   "count": 4
+  },
+  "buys": [
+   "light"
+  ],
+  "talk": [
+   {
+    "lines": [
+     "An old man leaning on a spade. He doesn't look up.",
+     "",
+     "\"Ground's been restless since the bells started.\"",
+     "\"Doesn't mean anything. Ground does that.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 2
+    },
+    "lines": [
+     "\"Six graves. Empty. Dug out from underneath.\"",
+     "",
+     "He finally looks at you. \"They're going home. Down there.",
+     "That's where they think home is now.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 3
+    },
+    "lines": [
+     "\"My family's kept this yard since before Ashwick had a name.\"",
+     "",
+     "\"We were told to keep the dead quiet. Never told why.",
+     "Never told what happens if we can't.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 4
+    },
+    "lines": [
+     "\"Found this in my grandfather's things. A watchman's lantern, burned",
+     "out. Fellow carried it in the old kingdom, the story goes, and",
+     "kept it lit forty years after he died.\"",
+     "",
+     "\"If you see a light like that down there, it's a friendly one.\""
+    ]
+   },
+   {
+    "cond": {
+     "min_act": 6
+    },
+    "lines": [
+     "The graveyard is half empty now. The Gravedigger sits among the open",
+     "graves with a lantern, every night.",
+     "",
+     "\"Someone has to be here when they come back. If they come back.\""
+    ]
+   },
+   {
+    "cond": {
+     "flag": "names_translated"
+    },
+    "lines": [
+     "\"Mira read me some of those names. My family's in there.",
+     "Great-great-something. A gravedigger, like me.\"",
+     "",
+     "\"You give them their names back down there. You hear me?\""
+    ]
+   }
+  ]
+ }
+]

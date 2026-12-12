@@ -1,0 +1,22 @@
+[
+ {"id": "new_king", "priority": 1, "title": "Ending II - The New King", "subtitle": "The corruption ending.",
+  "requires": {"min_corruption": 75},
+  "why": "Your corruption had reached the Hollowing. The crown did not need to ask.",
+  "lines": ["The crown is lighter than you expected.", "", "As you place it upon your head,", "the pain disappears.", "", "Your wounds close.", "", "Your heartbeat slows.", "", "Beyond the throne room, thousands of", "silent figures fall to their knees.", "", "You understand now why Aldren", "could never surrender it.", "", "Above the mountain, the bells begin", "to ring.", "", "And in Ashwick, a child asks her mother", "why the sun has disappeared.", "", "LONG LIVE THE KING."]},
+ {"id": "broken_seal", "priority": 2, "title": "Ending IV - The Broken Seal", "subtitle": "The catastrophic ending.",
+  "requires": {"any_not_flags": ["blade_reforged", "ritual_known"]},
+  "why": "You came to the throne without the means to close what Aldren opened: the reforged Blade of Severance and the Ritual of Unbinding.",
+  "lines": ["The king is dead.", "", "The crown is broken.", "", "For a moment, you believe you have won.", "", "Then something moves beneath the throne.", "", "The mountain trembles.", "", "You run.", "", "Behind you, the darkness follows.", "", "When you reach the surface, Ashwick", "is already silent.", "", "You remember the final words", "of the scholar's letter.", "", "Whatever happens,", "do not let him see the sky.", "", "You look upward.", "", "Something is looking back."]},
+ {"id": "last_guardian", "priority": 3, "title": "Ending III - The Last Guardian", "subtitle": "The sacrifice ending.",
+  "requires": {"min_corruption": 25},
+  "why": "You carried the blade and the ritual, but enough of the Hollow had taken root in you that the seal could only be held from the inside.",
+  "lines": ["The passage closes.", "", "The darkness retreats.", "", "You hear the sound of stone settling", "into place behind you.", "", "There will be no road home.", "", "Years pass.", "", "In Ashwick, children grow up hearing", "stories of the stranger who descended", "into the mountain and never returned.", "", "A statue is raised beside the village well.", "", "No one knows whether you are still alive.", "", "But beneath the mountain, a solitary", "lantern continues to burn.", "", "And nothing passes."]},
+ {"id": "forgotten_names", "priority": 4, "title": "Ending V - The Forgotten Names", "subtitle": "The bittersweet ending.",
+  "requires": {"any_not_flags": ["names_translated"]},
+  "why": "You sealed the Hollow and walked out alive, but the names in the Book were never made speakable. The souls of Eldrath remain bound.",
+  "lines": ["The bells fall silent.", "", "The mountain is sealed.", "", "Ashwick celebrates your return,", "and the roads to Eldrath reopen.", "", "But sometimes, when the wind blows", "from the north, you hear voices.", "", "Thousands of voices.", "", "Calling names that no living person", "remembers.", "", "You saved the kingdom.", "", "But not its people."]},
+ {"id": "dawn", "priority": 5, "title": "Ending I - The Dawn of Eldrath", "subtitle": "The restoration ending.",
+  "requires": {},
+  "why": "You recovered the Book of Names and gave the dead their names back, reforged the blade, learned the ritual, and stayed yourself.",
+  "lines": ["The crown falls from Aldren's head.", "", "For the first time in three hundred years,", "the king draws a mortal breath.", "", "He looks upon you, not with anger,", "but with exhaustion.", "", "\"Is it finally over?\"", "", "You nod.", "", "He closes his eyes.", "", "Far above, the bells of Eldrath ring", "one final time.", "", "As you emerge from the mountain, the sun", "rises over Ashwick.", "", "In the graveyard, the earth is still.", "", "The dead are sleeping.", "", "And the living begin again."]}
+]

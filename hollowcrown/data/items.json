@@ -1,0 +1,2217 @@
+{
+ "kinds": [
+  {
+   "id": "gold",
+   "name": "gold",
+   "type": "gold",
+   "glyph": "$",
+   "color": "bright_yellow",
+   "level": 0,
+   "rarity": 0,
+   "cost": 0
+  },
+  {
+   "id": "dagger",
+   "name": "Dagger",
+   "type": "weapon",
+   "glyph": "|",
+   "color": "white",
+   "level": 0,
+   "rarity": 2,
+   "cost": 10,
+   "dice": "1d4"
+  },
+  {
+   "id": "rapier",
+   "name": "Rapier",
+   "type": "weapon",
+   "glyph": "|",
+   "color": "white",
+   "level": 3,
+   "rarity": 3,
+   "cost": 40,
+   "dice": "1d6"
+  },
+  {
+   "id": "short_sword",
+   "name": "Short Sword",
+   "type": "weapon",
+   "glyph": "|",
+   "color": "white",
+   "level": 3,
+   "rarity": 2,
+   "cost": 50,
+   "dice": "1d7"
+  },
+  {
+   "id": "long_sword",
+   "name": "Long Sword",
+   "type": "weapon",
+   "glyph": "|",
+   "color": "white",
+   "level": 8,
+   "rarity": 2,
+   "cost": 300,
+   "dice": "2d5"
+  },
+  {
+   "id": "bastard_sword",
+   "name": "Bastard Sword",
+   "type": "weapon",
+   "glyph": "|",
+   "color": "white",
+   "level": 15,
+   "rarity": 3,
+   "cost": 350,
+   "dice": "3d4"
+  },
+  {
+   "id": "zweihander",
+   "name": "Zweihander",
+   "type": "weapon",
+   "glyph": "|",
+   "color": "white",
+   "level": 30,
+   "rarity": 4,
+   "cost": 1000,
+   "dice": "3d6"
+  },
+  {
+   "id": "executioners_sword",
+   "name": "Executioner's Sword",
+   "type": "weapon",
+   "glyph": "|",
+   "color": "bright_red",
+   "level": 45,
+   "rarity": 6,
+   "cost": 2500,
+   "dice": "4d5"
+  },
+  {
+   "id": "blade_of_ruin",
+   "name": "Blade of Ruin",
+   "type": "weapon",
+   "glyph": "|",
+   "color": "bright_magenta",
+   "level": 60,
+   "rarity": 12,
+   "cost": 5000,
+   "dice": "6d5"
+  },
+  {
+   "id": "quarterstaff",
+   "name": "Quarterstaff",
+   "type": "weapon",
+   "glyph": "\\",
+   "color": "yellow",
+   "level": 0,
+   "rarity": 2,
+   "cost": 20,
+   "dice": "1d9"
+  },
+  {
+   "id": "mace",
+   "name": "Mace",
+   "type": "weapon",
+   "glyph": "\\",
+   "color": "white",
+   "level": 3,
+   "rarity": 2,
+   "cost": 65,
+   "dice": "2d4"
+  },
+  {
+   "id": "war_hammer",
+   "name": "War Hammer",
+   "type": "weapon",
+   "glyph": "\\",
+   "color": "white",
+   "level": 10,
+   "rarity": 3,
+   "cost": 225,
+   "dice": "3d3"
+  },
+  {
+   "id": "morning_star",
+   "name": "Morning Star",
+   "type": "weapon",
+   "glyph": "\\",
+   "color": "white",
+   "level": 12,
+   "rarity": 3,
+   "cost": 396,
+   "dice": "2d6"
+  },
+  {
+   "id": "great_hammer",
+   "name": "Great Hammer",
+   "type": "weapon",
+   "glyph": "\\",
+   "color": "white",
+   "level": 40,
+   "rarity": 5,
+   "cost": 1800,
+   "dice": "4d5"
+  },
+  {
+   "id": "spear",
+   "name": "Spear",
+   "type": "weapon",
+   "glyph": "/",
+   "color": "white",
+   "level": 3,
+   "rarity": 2,
+   "cost": 36,
+   "dice": "1d6"
+  },
+  {
+   "id": "battle_axe",
+   "name": "Battle Axe",
+   "type": "weapon",
+   "glyph": "/",
+   "color": "white",
+   "level": 15,
+   "rarity": 3,
+   "cost": 334,
+   "dice": "2d8"
+  },
+  {
+   "id": "glaive",
+   "name": "Glaive",
+   "type": "weapon",
+   "glyph": "/",
+   "color": "white",
+   "level": 15,
+   "rarity": 3,
+   "cost": 363,
+   "dice": "2d6"
+  },
+  {
+   "id": "halberd",
+   "name": "Halberd",
+   "type": "weapon",
+   "glyph": "/",
+   "color": "white",
+   "level": 25,
+   "rarity": 4,
+   "cost": 430,
+   "dice": "3d5"
+  },
+  {
+   "id": "great_axe",
+   "name": "Great Axe",
+   "type": "weapon",
+   "glyph": "/",
+   "color": "white",
+   "level": 30,
+   "rarity": 4,
+   "cost": 800,
+   "dice": "4d4"
+  },
+  {
+   "id": "lochaber_axe",
+   "name": "Lochaber Axe",
+   "type": "weapon",
+   "glyph": "/",
+   "color": "white",
+   "level": 40,
+   "rarity": 5,
+   "cost": 1500,
+   "dice": "3d8"
+  },
+  {
+   "id": "sling",
+   "name": "Sling",
+   "type": "bow",
+   "glyph": "}",
+   "color": "yellow",
+   "level": 1,
+   "rarity": 3,
+   "cost": 5,
+   "mult": 2
+  },
+  {
+   "id": "short_bow",
+   "name": "Short Bow",
+   "type": "bow",
+   "glyph": "}",
+   "color": "yellow",
+   "level": 3,
+   "rarity": 2,
+   "cost": 80,
+   "mult": 2
+  },
+  {
+   "id": "long_bow",
+   "name": "Long Bow",
+   "type": "bow",
+   "glyph": "}",
+   "color": "yellow",
+   "level": 10,
+   "rarity": 3,
+   "cost": 120,
+   "mult": 3
+  },
+  {
+   "id": "war_bow",
+   "name": "War Bow of the Watch",
+   "type": "bow",
+   "glyph": "}",
+   "color": "bright_white",
+   "level": 40,
+   "rarity": 6,
+   "cost": 1500,
+   "mult": 4
+  },
+  {
+   "id": "arrow",
+   "name": "Arrow",
+   "type": "ammo",
+   "glyph": "{",
+   "color": "yellow",
+   "level": 1,
+   "rarity": 2,
+   "cost": 1,
+   "dice": "1d6"
+  },
+  {
+   "id": "seeker_arrow",
+   "name": "Seeker Arrow",
+   "type": "ammo",
+   "glyph": "{",
+   "color": "bright_yellow",
+   "level": 30,
+   "rarity": 6,
+   "cost": 20,
+   "dice": "4d4"
+  },
+  {
+   "id": "robe",
+   "name": "Robe",
+   "type": "armor",
+   "slot": "body",
+   "glyph": "(",
+   "color": "blue",
+   "level": 0,
+   "rarity": 2,
+   "cost": 4,
+   "ac": 2
+  },
+  {
+   "id": "soft_leather",
+   "name": "Soft Leather Armour",
+   "type": "armor",
+   "slot": "body",
+   "glyph": "(",
+   "color": "yellow",
+   "level": 1,
+   "rarity": 2,
+   "cost": 18,
+   "ac": 8
+  },
+  {
+   "id": "hard_leather",
+   "name": "Hard Leather Armour",
+   "type": "armor",
+   "slot": "body",
+   "glyph": "(",
+   "color": "yellow",
+   "level": 5,
+   "rarity": 2,
+   "cost": 150,
+   "ac": 16
+  },
+  {
+   "id": "leather_scale",
+   "name": "Leather Scale Mail",
+   "type": "armor",
+   "slot": "body",
+   "glyph": "(",
+   "color": "yellow",
+   "level": 10,
+   "rarity": 3,
+   "cost": 450,
+   "ac": 20
+  },
+  {
+   "id": "chain_mail",
+   "name": "Chain Mail",
+   "type": "armor",
+   "slot": "body",
+   "glyph": "[",
+   "color": "white",
+   "level": 20,
+   "rarity": 3,
+   "cost": 750,
+   "ac": 32
+  },
+  {
+   "id": "augmented_chain",
+   "name": "Augmented Chain Mail",
+   "type": "armor",
+   "slot": "body",
+   "glyph": "[",
+   "color": "white",
+   "level": 30,
+   "rarity": 4,
+   "cost": 1100,
+   "ac": 42
+  },
+  {
+   "id": "plate_armour",
+   "name": "Full Plate Armour",
+   "type": "armor",
+   "slot": "body",
+   "glyph": "[",
+   "color": "bright_white",
+   "level": 40,
+   "rarity": 5,
+   "cost": 2500,
+   "ac": 50
+  },
+  {
+   "id": "mithril_chain",
+   "name": "Mithril Chain Mail",
+   "type": "armor",
+   "slot": "body",
+   "glyph": "[",
+   "color": "bright_cyan",
+   "level": 45,
+   "rarity": 8,
+   "cost": 4000,
+   "ac": 44,
+   "stealth": 1
+  },
+  {
+   "id": "dragon_scale",
+   "name": "Dragon Scale Mail",
+   "type": "armor",
+   "slot": "body",
+   "glyph": "[",
+   "color": "red",
+   "level": 55,
+   "rarity": 10,
+   "cost": 8000,
+   "ac": 60,
+   "resist": [
+    "fire"
+   ]
+  },
+  {
+   "id": "wicker_shield",
+   "name": "Wicker Shield",
+   "type": "armor",
+   "slot": "shield",
+   "glyph": ")",
+   "color": "yellow",
+   "level": 1,
+   "rarity": 2,
+   "cost": 5,
+   "ac": 2
+  },
+  {
+   "id": "leather_shield",
+   "name": "Leather Shield",
+   "type": "armor",
+   "slot": "shield",
+   "glyph": ")",
+   "color": "yellow",
+   "level": 3,
+   "rarity": 2,
+   "cost": 30,
+   "ac": 8
+  },
+  {
+   "id": "kite_shield",
+   "name": "Kite Shield",
+   "type": "armor",
+   "slot": "shield",
+   "glyph": ")",
+   "color": "white",
+   "level": 20,
+   "rarity": 3,
+   "cost": 400,
+   "ac": 16
+  },
+  {
+   "id": "tower_shield",
+   "name": "Tower Shield",
+   "type": "armor",
+   "slot": "shield",
+   "glyph": ")",
+   "color": "bright_white",
+   "level": 35,
+   "rarity": 5,
+   "cost": 1200,
+   "ac": 24
+  },
+  {
+   "id": "leather_cap",
+   "name": "Hard Leather Cap",
+   "type": "armor",
+   "slot": "head",
+   "glyph": "]",
+   "color": "yellow",
+   "level": 1,
+   "rarity": 2,
+   "cost": 12,
+   "ac": 2
+  },
+  {
+   "id": "iron_helm",
+   "name": "Iron Helm",
+   "type": "armor",
+   "slot": "head",
+   "glyph": "]",
+   "color": "white",
+   "level": 10,
+   "rarity": 3,
+   "cost": 75,
+   "ac": 7
+  },
+  {
+   "id": "steel_helm",
+   "name": "Steel Helm",
+   "type": "armor",
+   "slot": "head",
+   "glyph": "]",
+   "color": "white",
+   "level": 20,
+   "rarity": 3,
+   "cost": 200,
+   "ac": 9
+  },
+  {
+   "id": "great_helm",
+   "name": "Great Helm",
+   "type": "armor",
+   "slot": "head",
+   "glyph": "]",
+   "color": "bright_white",
+   "level": 35,
+   "rarity": 5,
+   "cost": 900,
+   "ac": 14
+  },
+  {
+   "id": "leather_gloves",
+   "name": "Leather Gloves",
+   "type": "armor",
+   "slot": "hands",
+   "glyph": "]",
+   "color": "yellow",
+   "level": 1,
+   "rarity": 2,
+   "cost": 3,
+   "ac": 1
+  },
+  {
+   "id": "gauntlets",
+   "name": "Gauntlets",
+   "type": "armor",
+   "slot": "hands",
+   "glyph": "]",
+   "color": "white",
+   "level": 10,
+   "rarity": 3,
+   "cost": 35,
+   "ac": 3
+  },
+  {
+   "id": "soft_boots",
+   "name": "Soft Leather Boots",
+   "type": "armor",
+   "slot": "feet",
+   "glyph": "]",
+   "color": "yellow",
+   "level": 1,
+   "rarity": 2,
+   "cost": 4,
+   "ac": 2
+  },
+  {
+   "id": "hard_boots",
+   "name": "Hard Leather Boots",
+   "type": "armor",
+   "slot": "feet",
+   "glyph": "]",
+   "color": "yellow",
+   "level": 10,
+   "rarity": 3,
+   "cost": 12,
+   "ac": 4
+  },
+  {
+   "id": "iron_boots",
+   "name": "Iron Shod Boots",
+   "type": "armor",
+   "slot": "feet",
+   "glyph": "]",
+   "color": "white",
+   "level": 30,
+   "rarity": 4,
+   "cost": 300,
+   "ac": 7
+  },
+  {
+   "id": "cloak",
+   "name": "Cloak",
+   "type": "armor",
+   "slot": "cloak",
+   "glyph": "(",
+   "color": "green",
+   "level": 1,
+   "rarity": 2,
+   "cost": 3,
+   "ac": 1
+  },
+  {
+   "id": "fur_cloak",
+   "name": "Fur Cloak",
+   "type": "armor",
+   "slot": "cloak",
+   "glyph": "(",
+   "color": "yellow",
+   "level": 10,
+   "rarity": 3,
+   "cost": 50,
+   "ac": 3
+  },
+  {
+   "id": "shadow_cloak",
+   "name": "Shadow Cloak",
+   "type": "armor",
+   "slot": "cloak",
+   "glyph": "(",
+   "color": "bright_black",
+   "level": 30,
+   "rarity": 6,
+   "cost": 800,
+   "ac": 4,
+   "stealth": 2
+  },
+  {
+   "id": "torch",
+   "name": "Wooden Torch",
+   "type": "light",
+   "glyph": "~",
+   "color": "yellow",
+   "level": 0,
+   "rarity": 1,
+   "cost": 1,
+   "radius": 2
+  },
+  {
+   "id": "lantern",
+   "name": "Lantern",
+   "type": "light",
+   "glyph": "~",
+   "color": "bright_yellow",
+   "level": 5,
+   "rarity": 3,
+   "cost": 100,
+   "radius": 3
+  },
+  {
+   "id": "ring_protection",
+   "name": "Ring of Protection",
+   "type": "ring",
+   "glyph": "=",
+   "color": "white",
+   "level": 10,
+   "rarity": 4,
+   "cost": 500,
+   "pval_dice": "1d5+4",
+   "pval_field": "to_a"
+  },
+  {
+   "id": "ring_slaying",
+   "name": "Ring of Slaying",
+   "type": "ring",
+   "glyph": "=",
+   "color": "white",
+   "level": 30,
+   "rarity": 8,
+   "cost": 1500,
+   "pval_dice": "1d5+2",
+   "pval_field": "to_d"
+  },
+  {
+   "id": "ring_strength",
+   "name": "Ring of Strength",
+   "type": "ring",
+   "glyph": "=",
+   "color": "white",
+   "level": 30,
+   "rarity": 8,
+   "cost": 2000,
+   "stats": {
+    "str": 2
+   }
+  },
+  {
+   "id": "ring_dexterity",
+   "name": "Ring of Dexterity",
+   "type": "ring",
+   "glyph": "=",
+   "color": "white",
+   "level": 30,
+   "rarity": 8,
+   "cost": 2000,
+   "stats": {
+    "dex": 2
+   }
+  },
+  {
+   "id": "ring_resist_fire",
+   "name": "Ring of Resist Fire",
+   "type": "ring",
+   "glyph": "=",
+   "color": "white",
+   "level": 10,
+   "rarity": 4,
+   "cost": 250,
+   "resist": [
+    "fire"
+   ]
+  },
+  {
+   "id": "ring_resist_cold",
+   "name": "Ring of Resist Cold",
+   "type": "ring",
+   "glyph": "=",
+   "color": "white",
+   "level": 10,
+   "rarity": 4,
+   "cost": 250,
+   "resist": [
+    "cold"
+   ]
+  },
+  {
+   "id": "ring_resist_poison",
+   "name": "Ring of Resist Poison",
+   "type": "ring",
+   "glyph": "=",
+   "color": "white",
+   "level": 40,
+   "rarity": 8,
+   "cost": 4000,
+   "resist": [
+    "poison"
+   ]
+  },
+  {
+   "id": "ring_free_action",
+   "name": "Ring of Free Action",
+   "type": "ring",
+   "glyph": "=",
+   "color": "white",
+   "level": 20,
+   "rarity": 5,
+   "cost": 1500,
+   "free_act": true
+  },
+  {
+   "id": "ring_see_invisible",
+   "name": "Ring of See Invisible",
+   "type": "ring",
+   "glyph": "=",
+   "color": "white",
+   "level": 25,
+   "rarity": 5,
+   "cost": 1500,
+   "see_invis": true
+  },
+  {
+   "id": "ring_speed",
+   "name": "Ring of Speed",
+   "type": "ring",
+   "glyph": "=",
+   "color": "white",
+   "level": 65,
+   "rarity": 30,
+   "cost": 100000,
+   "speed": 10
+  },
+  {
+   "id": "amulet_wisdom",
+   "name": "Amulet of Wisdom",
+   "type": "amulet",
+   "glyph": "\"",
+   "color": "white",
+   "level": 20,
+   "rarity": 6,
+   "cost": 1500,
+   "stats": {
+    "wis": 2
+   }
+  },
+  {
+   "id": "amulet_intellect",
+   "name": "Amulet of Intellect",
+   "type": "amulet",
+   "glyph": "\"",
+   "color": "white",
+   "level": 25,
+   "rarity": 6,
+   "cost": 1500,
+   "stats": {
+    "int": 2
+   }
+  },
+  {
+   "id": "amulet_resist_dark",
+   "name": "Amulet of the Unlit Road",
+   "type": "amulet",
+   "glyph": "\"",
+   "color": "white",
+   "level": 15,
+   "rarity": 5,
+   "cost": 900,
+   "resist": [
+    "dark"
+   ]
+  },
+  {
+   "id": "amulet_warding",
+   "name": "Amulet of Warding",
+   "type": "amulet",
+   "glyph": "\"",
+   "color": "white",
+   "level": 15,
+   "rarity": 5,
+   "cost": 800,
+   "fear_immune": true
+  },
+  {
+   "id": "amulet_regeneration",
+   "name": "Amulet of Regeneration",
+   "type": "amulet",
+   "glyph": "\"",
+   "color": "white",
+   "level": 35,
+   "rarity": 7,
+   "cost": 3000,
+   "regen": true
+  },
+  {
+   "id": "amulet_light",
+   "name": "Amulet of the Watchfire",
+   "type": "amulet",
+   "glyph": "\"",
+   "color": "white",
+   "level": 5,
+   "rarity": 4,
+   "cost": 300,
+   "light": 3
+  },
+  {
+   "id": "cure_light",
+   "name": "Potion of Cure Light Wounds",
+   "plural": "Potions of Cure Light Wounds",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 1,
+   "rarity": 1,
+   "cost": 20,
+   "effect": {
+    "type": "heal",
+    "amount": "4d8+5",
+    "cure": [
+     "poison"
+    ]
+   }
+  },
+  {
+   "id": "cure_serious",
+   "name": "Potion of Cure Serious Wounds",
+   "plural": "Potions of Cure Serious Wounds",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 5,
+   "rarity": 2,
+   "cost": 40,
+   "effect": {
+    "type": "heal",
+    "amount": "8d8+10",
+    "cure": [
+     "poison",
+     "confused",
+     "afraid"
+    ]
+   }
+  },
+  {
+   "id": "cure_critical",
+   "name": "Potion of Cure Critical Wounds",
+   "plural": "Potions of Cure Critical Wounds",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 15,
+   "rarity": 2,
+   "cost": 100,
+   "effect": {
+    "type": "heal",
+    "amount": "15d8+20",
+    "cure": [
+     "poison",
+     "confused",
+     "afraid"
+    ]
+   }
+  },
+  {
+   "id": "healing",
+   "name": "Potion of Healing",
+   "plural": "Potions of Healing",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 30,
+   "rarity": 4,
+   "cost": 500,
+   "effect": {
+    "type": "heal",
+    "amount": "300d1",
+    "percent": 20,
+    "cure": [
+     "poison",
+     "confused",
+     "afraid"
+    ]
+   }
+  },
+  {
+   "id": "restore_mana",
+   "name": "Potion of Restore Mana",
+   "plural": "Potions of Restore Mana",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 25,
+   "rarity": 4,
+   "cost": 350,
+   "effect": {
+    "type": "mana",
+    "amount": "200d1"
+   }
+  },
+  {
+   "id": "speed",
+   "name": "Potion of Speed",
+   "plural": "Potions of Speed",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 5,
+   "rarity": 4,
+   "cost": 75,
+   "effect": {
+    "type": "buff",
+    "name": "haste",
+    "turns": "1d20+20"
+   }
+  },
+  {
+   "id": "heroism",
+   "name": "Potion of Heroism",
+   "plural": "Potions of Heroism",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 1,
+   "rarity": 2,
+   "cost": 35,
+   "effect": [
+    {
+     "type": "buff",
+     "name": "hero",
+     "turns": "1d25+25"
+    },
+    {
+     "type": "heal",
+     "amount": "10d1"
+    }
+   ]
+  },
+  {
+   "id": "resist_heat",
+   "name": "Potion of Resist Heat",
+   "plural": "Potions of Resist Heat",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 5,
+   "rarity": 3,
+   "cost": 30,
+   "effect": {
+    "type": "buff",
+    "name": "resist_fire",
+    "turns": "1d10+10"
+   }
+  },
+  {
+   "id": "resist_cold_p",
+   "name": "Potion of Resist Cold",
+   "plural": "Potions of Resist Cold",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 5,
+   "rarity": 3,
+   "cost": 30,
+   "effect": {
+    "type": "buff",
+    "name": "resist_cold",
+    "turns": "1d10+10"
+   }
+  },
+  {
+   "id": "resist_poison_p",
+   "name": "Potion of Resist Poison",
+   "plural": "Potions of Resist Poison",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 10,
+   "rarity": 3,
+   "cost": 60,
+   "effect": {
+    "type": "buff",
+    "name": "resist_poison",
+    "turns": "1d10+10"
+   }
+  },
+  {
+   "id": "true_sight",
+   "name": "Potion of True Sight",
+   "plural": "Potions of True Sight",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 10,
+   "rarity": 4,
+   "cost": 60,
+   "effect": {
+    "type": "buff",
+    "name": "see_invis",
+    "turns": "1d40+40"
+   }
+  },
+  {
+   "id": "purity",
+   "name": "Potion of Purity",
+   "plural": "Potions of Purity",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 20,
+   "rarity": 6,
+   "cost": 600,
+   "effect": {
+    "type": "corruption",
+    "amount": -12
+   }
+  },
+  {
+   "id": "black_ichor",
+   "name": "Potion of Black Ichor",
+   "plural": "Potions of Black Ichor",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 8,
+   "rarity": 4,
+   "cost": 50,
+   "effect": [
+    {
+     "type": "heal",
+     "percent": 100,
+     "cure": [
+      "poison",
+      "confused",
+      "afraid"
+     ]
+    },
+    {
+     "type": "buff",
+     "name": "hero",
+     "turns": "1d20+20"
+    },
+    {
+     "type": "corruption",
+     "amount": 6
+    }
+   ]
+  },
+  {
+   "id": "pot_strength",
+   "name": "Potion of Strength",
+   "plural": "Potions of Strength",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 30,
+   "rarity": 12,
+   "cost": 4000,
+   "effect": {
+    "type": "stat",
+    "stat": "str"
+   }
+  },
+  {
+   "id": "pot_dexterity",
+   "name": "Potion of Dexterity",
+   "plural": "Potions of Dexterity",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 30,
+   "rarity": 12,
+   "cost": 4000,
+   "effect": {
+    "type": "stat",
+    "stat": "dex"
+   }
+  },
+  {
+   "id": "pot_constitution",
+   "name": "Potion of Toughness",
+   "plural": "Potions of Toughness",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 30,
+   "rarity": 12,
+   "cost": 4000,
+   "effect": {
+    "type": "stat",
+    "stat": "con"
+   }
+  },
+  {
+   "id": "pot_intelligence",
+   "name": "Potion of Intellect",
+   "plural": "Potions of Intellect",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 30,
+   "rarity": 12,
+   "cost": 4000,
+   "effect": {
+    "type": "stat",
+    "stat": "int"
+   }
+  },
+  {
+   "id": "pot_wisdom",
+   "name": "Potion of Contemplation",
+   "plural": "Potions of Contemplation",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 30,
+   "rarity": 12,
+   "cost": 4000,
+   "effect": {
+    "type": "stat",
+    "stat": "wis"
+   }
+  },
+  {
+   "id": "enlightenment",
+   "name": "Potion of Remembered Lives",
+   "plural": "Potions of Remembered Lives",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 45,
+   "rarity": 15,
+   "cost": 8000,
+   "effect": {
+    "type": "xp",
+    "amount": "1d1000+500"
+   }
+  },
+  {
+   "id": "pot_poison",
+   "name": "Potion of Poison",
+   "plural": "Potions of Poison",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 3,
+   "rarity": 4,
+   "cost": 0,
+   "effect": {
+    "type": "status",
+    "name": "poison",
+    "turns": "1d10+5",
+    "msg": "You feel very sick."
+   }
+  },
+  {
+   "id": "pot_confusion",
+   "name": "Potion of Grave Wine",
+   "plural": "Potions of Grave Wine",
+   "type": "potion",
+   "glyph": "!",
+   "color": "white",
+   "level": 5,
+   "rarity": 4,
+   "cost": 0,
+   "effect": {
+    "type": "status",
+    "name": "confused",
+    "turns": "1d5+3",
+    "msg": "Hey! This is grave wine!"
+   }
+  },
+  {
+   "id": "phase_door",
+   "name": "Scroll of Phase Door",
+   "plural": "Scrolls of Phase Door",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 1,
+   "rarity": 1,
+   "cost": 15,
+   "effect": {
+    "type": "phase",
+    "range": 10
+   }
+  },
+  {
+   "id": "word_of_recall",
+   "name": "Scroll of Word of Recall",
+   "plural": "Scrolls of Word of Recall",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 5,
+   "rarity": 3,
+   "cost": 150,
+   "effect": {
+    "type": "recall"
+   }
+  },
+  {
+   "id": "identify",
+   "name": "Scroll of Identify",
+   "plural": "Scrolls of Identify",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 1,
+   "rarity": 2,
+   "cost": 60,
+   "effect": {
+    "type": "identify"
+   }
+  },
+  {
+   "id": "light",
+   "name": "Scroll of Light",
+   "plural": "Scrolls of Light",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 0,
+   "rarity": 2,
+   "cost": 15,
+   "effect": {
+    "type": "light_area",
+    "radius": 4
+   }
+  },
+  {
+   "id": "magic_mapping",
+   "name": "Scroll of Magic Mapping",
+   "plural": "Scrolls of Magic Mapping",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 5,
+   "rarity": 3,
+   "cost": 75,
+   "effect": {
+    "type": "map_area",
+    "radius": 30
+   }
+  },
+  {
+   "id": "detect_life",
+   "name": "Scroll of Detect Life",
+   "plural": "Scrolls of Detect Life",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 3,
+   "rarity": 2,
+   "cost": 20,
+   "effect": {
+    "type": "detect_monsters",
+    "radius": 30
+   }
+  },
+  {
+   "id": "trap_detection",
+   "name": "Scroll of Trap Detection",
+   "plural": "Scrolls of Trap Detection",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 1,
+   "rarity": 2,
+   "cost": 15,
+   "effect": {
+    "type": "detect_traps",
+    "radius": 25
+   }
+  },
+  {
+   "id": "teleportation",
+   "name": "Scroll of Teleportation",
+   "plural": "Scrolls of Teleportation",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 10,
+   "rarity": 3,
+   "cost": 40,
+   "effect": {
+    "type": "teleport",
+    "range": 60
+   }
+  },
+  {
+   "id": "remove_curse",
+   "name": "Scroll of Remove Curse",
+   "plural": "Scrolls of Remove Curse",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 10,
+   "rarity": 4,
+   "cost": 100,
+   "effect": {
+    "type": "remove_curse"
+   }
+  },
+  {
+   "id": "enchant_weapon",
+   "name": "Scroll of Enchant Weapon",
+   "plural": "Scrolls of Enchant Weapon",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 10,
+   "rarity": 4,
+   "cost": 125,
+   "effect": {
+    "type": "enchant",
+    "what": "weapon"
+   }
+  },
+  {
+   "id": "enchant_armour",
+   "name": "Scroll of Enchant Armour",
+   "plural": "Scrolls of Enchant Armour",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 10,
+   "rarity": 4,
+   "cost": 125,
+   "effect": {
+    "type": "enchant",
+    "what": "armor"
+   }
+  },
+  {
+   "id": "blessing",
+   "name": "Scroll of Blessing",
+   "plural": "Scrolls of Blessing",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 1,
+   "rarity": 2,
+   "cost": 15,
+   "effect": {
+    "type": "buff",
+    "name": "bless",
+    "turns": "1d12+6"
+   }
+  },
+  {
+   "id": "aggravate",
+   "name": "Scroll of Aggravate Monster",
+   "plural": "Scrolls of Aggravate Monster",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 5,
+   "rarity": 4,
+   "cost": 0,
+   "effect": {
+    "type": "aggravate"
+   }
+  },
+  {
+   "id": "summon_undead",
+   "name": "Scroll of Raise the Dead",
+   "plural": "Scrolls of Raise the Dead",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 10,
+   "rarity": 5,
+   "cost": 0,
+   "effect": {
+    "type": "summon",
+    "what": "undead",
+    "count": "1d3"
+   }
+  },
+  {
+   "id": "darkness",
+   "name": "Scroll of Darkness",
+   "plural": "Scrolls of Darkness",
+   "type": "scroll",
+   "glyph": "?",
+   "color": "white",
+   "level": 1,
+   "rarity": 4,
+   "cost": 0,
+   "effect": {
+    "type": "darkness"
+   }
+  },
+  {
+   "id": "wand_magic_missile",
+   "name": "Wand of Magic Missile",
+   "plural": "Wands of Magic Missile",
+   "type": "wand",
+   "glyph": "-",
+   "color": "white",
+   "level": 2,
+   "rarity": 2,
+   "cost": 100,
+   "charges": "1d10+8",
+   "effect": {
+    "type": "bolt",
+    "elem": "arcane",
+    "dice": "3d4"
+   }
+  },
+  {
+   "id": "wand_stinking_cloud",
+   "name": "Wand of Stinking Cloud",
+   "plural": "Wands of Stinking Cloud",
+   "type": "wand",
+   "glyph": "-",
+   "color": "white",
+   "level": 5,
+   "rarity": 2,
+   "cost": 400,
+   "charges": "1d8+6",
+   "effect": {
+    "type": "ball",
+    "elem": "poison",
+    "dice": "4d4+4",
+    "radius": 2
+   }
+  },
+  {
+   "id": "wand_slow",
+   "name": "Wand of Slow Monster",
+   "plural": "Wands of Slow Monster",
+   "type": "wand",
+   "glyph": "-",
+   "color": "white",
+   "level": 5,
+   "rarity": 3,
+   "cost": 300,
+   "charges": "1d10+8",
+   "effect": {
+    "type": "hex",
+    "status": "slow",
+    "turns": "2d10+10"
+   }
+  },
+  {
+   "id": "wand_hold",
+   "name": "Wand of Hold Monster",
+   "plural": "Wands of Hold Monster",
+   "type": "wand",
+   "glyph": "-",
+   "color": "white",
+   "level": 10,
+   "rarity": 3,
+   "cost": 500,
+   "charges": "1d8+5",
+   "effect": {
+    "type": "hex",
+    "status": "held",
+    "turns": "1d4+3"
+   }
+  },
+  {
+   "id": "wand_lightning",
+   "name": "Wand of Lightning Bolts",
+   "plural": "Wands of Lightning Bolts",
+   "type": "wand",
+   "glyph": "-",
+   "color": "white",
+   "level": 12,
+   "rarity": 3,
+   "cost": 600,
+   "charges": "1d8+6",
+   "effect": {
+    "type": "bolt",
+    "elem": "elec",
+    "dice": "6d6"
+   }
+  },
+  {
+   "id": "wand_frost",
+   "name": "Wand of Frost Bolts",
+   "plural": "Wands of Frost Bolts",
+   "type": "wand",
+   "glyph": "-",
+   "color": "white",
+   "level": 15,
+   "rarity": 3,
+   "cost": 800,
+   "charges": "1d8+6",
+   "effect": {
+    "type": "bolt",
+    "elem": "cold",
+    "dice": "8d8"
+   }
+  },
+  {
+   "id": "wand_fire",
+   "name": "Wand of Fire Bolts",
+   "plural": "Wands of Fire Bolts",
+   "type": "wand",
+   "glyph": "-",
+   "color": "white",
+   "level": 25,
+   "rarity": 4,
+   "cost": 1000,
+   "charges": "1d8+6",
+   "effect": {
+    "type": "bolt",
+    "elem": "fire",
+    "dice": "12d8"
+   }
+  },
+  {
+   "id": "wand_drain_life",
+   "name": "Wand of Drain Life",
+   "plural": "Wands of Drain Life",
+   "type": "wand",
+   "glyph": "-",
+   "color": "white",
+   "level": 40,
+   "rarity": 6,
+   "cost": 2500,
+   "charges": "1d4+3",
+   "effect": {
+    "type": "drain",
+    "dice": "15d10"
+   }
+  },
+  {
+   "id": "wand_dragon_flame",
+   "name": "Wand of Dragon's Flame",
+   "plural": "Wands of Dragon's Flame",
+   "type": "wand",
+   "glyph": "-",
+   "color": "white",
+   "level": 50,
+   "rarity": 8,
+   "cost": 4000,
+   "charges": "1d4+4",
+   "effect": {
+    "type": "ball",
+    "elem": "fire",
+    "dice": "25d10",
+    "radius": 3
+   }
+  },
+  {
+   "id": "magic_book_1",
+   "name": "Primer of the Arcane",
+   "type": "book",
+   "glyph": "?",
+   "color": "bright_red",
+   "level": 0,
+   "rarity": 5,
+   "cost": 25,
+   "unique_name": false
+  },
+  {
+   "id": "magic_book_2",
+   "name": "Conjurings of the Deep",
+   "type": "book",
+   "glyph": "?",
+   "color": "bright_red",
+   "level": 12,
+   "rarity": 10,
+   "cost": 600
+  },
+  {
+   "id": "magic_book_3",
+   "name": "Sorcery of the Last Court",
+   "type": "book",
+   "glyph": "?",
+   "color": "bright_red",
+   "level": 32,
+   "rarity": 20,
+   "cost": 4000
+  },
+  {
+   "id": "divine_book_1",
+   "name": "Litany of the Morning",
+   "type": "book",
+   "glyph": "?",
+   "color": "bright_white",
+   "level": 0,
+   "rarity": 5,
+   "cost": 25
+  },
+  {
+   "id": "divine_book_2",
+   "name": "Psalms of the Unburied",
+   "type": "book",
+   "glyph": "?",
+   "color": "bright_white",
+   "level": 12,
+   "rarity": 10,
+   "cost": 600
+  },
+  {
+   "id": "divine_book_3",
+   "name": "Rite of the Last Dawn",
+   "type": "book",
+   "glyph": "?",
+   "color": "bright_white",
+   "level": 32,
+   "rarity": 20,
+   "cost": 4000
+  },
+  {
+   "id": "nature_book_1",
+   "name": "Songs of Root and Stone",
+   "type": "book",
+   "glyph": "?",
+   "color": "bright_green",
+   "level": 0,
+   "rarity": 5,
+   "cost": 25
+  },
+  {
+   "id": "nature_book_2",
+   "name": "Chants of the Drowned Wood",
+   "type": "book",
+   "glyph": "?",
+   "color": "bright_green",
+   "level": 12,
+   "rarity": 10,
+   "cost": 600
+  },
+  {
+   "id": "nature_book_3",
+   "name": "The Green Covenant",
+   "type": "book",
+   "glyph": "?",
+   "color": "bright_green",
+   "level": 32,
+   "rarity": 20,
+   "cost": 4000
+  },
+  {
+   "id": "forbidden_book_1",
+   "name": "The Whispering Grimoire",
+   "type": "book",
+   "glyph": "?",
+   "color": "magenta",
+   "level": 0,
+   "rarity": 6,
+   "cost": 25
+  },
+  {
+   "id": "forbidden_book_2",
+   "name": "Litanies of the Hollow",
+   "type": "book",
+   "glyph": "?",
+   "color": "magenta",
+   "level": 12,
+   "rarity": 12,
+   "cost": 600
+  },
+  {
+   "id": "forbidden_book_3",
+   "name": "The Black Liturgy",
+   "type": "book",
+   "glyph": "?",
+   "color": "magenta",
+   "level": 32,
+   "rarity": 22,
+   "cost": 4000
+  },
+  {
+   "id": "journal",
+   "name": "Tattered Journal",
+   "type": "journal",
+   "glyph": "?",
+   "color": "bright_black",
+   "level": 0,
+   "rarity": 0,
+   "cost": 0
+  },
+  {
+   "id": "manuscript",
+   "name": "Ancient Manuscript",
+   "type": "manuscript",
+   "glyph": "?",
+   "color": "yellow",
+   "level": 0,
+   "rarity": 0,
+   "cost": 0
+  },
+  {
+   "id": "royal_seal_1",
+   "name": "the First Royal Seal",
+   "type": "quest",
+   "glyph": "*",
+   "color": "bright_yellow",
+   "level": 10,
+   "rarity": 0,
+   "cost": 0,
+   "unique_name": true,
+   "sets_flag": "first_seal",
+   "desc": [
+    "A disc of black iron stamped with the crowned tower of Eldrath.",
+    "The Gatekeeper wore it on a chain beneath his armour.",
+    "The soldiers of the old kingdom were sworn to obey whoever carried it."
+   ],
+   "pickup_text": [
+    "You lift the First Royal Seal from the Gatekeeper's armour.",
+    "",
+    "It is heavier than it should be, and cold, and somewhere far",
+    "below you something notices that it has been moved."
+   ]
+  },
+  {
+   "id": "book_of_names",
+   "name": "the Book of Names",
+   "type": "quest",
+   "glyph": "*",
+   "color": "bright_white",
+   "level": 20,
+   "rarity": 0,
+   "cost": 0,
+   "unique_name": true,
+   "sets_flag": "has_book_of_names",
+   "readable": "names",
+   "translatable": "names_translated",
+   "pickup_text": [
+    "The Book of Names is bound in grey leather and lighter than it looks.",
+    "Every page is dense with names, written in the old court script.",
+    "",
+    "Mira in Ashwick reads the court script. She could make them speakable again."
+   ],
+   "translation": {
+    "short": "Mira reads late into the night. By dawn, every name can be spoken.",
+    "corruption": -10,
+    "xp": 1500,
+    "lines": [
+     "Mira does not sleep. She reads every name aloud as she copies it,",
+     "in a voice that gets steadier as the night goes on.",
+     "",
+     "\"They were not soldiers,\" she says at dawn. \"Bakers. Midwives.",
+     "A boy who kept the palace dogs. He fed them himself.\"",
+     "",
+     "\"If you speak these in the throne room, at the end, they can go.\"",
+     "",
+     "You feel lighter."
+    ]
+   }
+  },
+  {
+   "id": "drowned_tablet",
+   "name": "the Drowned Tablet",
+   "type": "quest",
+   "glyph": "*",
+   "color": "bright_cyan",
+   "level": 30,
+   "rarity": 0,
+   "cost": 0,
+   "unique_name": true,
+   "sets_flag": "has_tablet",
+   "translatable": "crown_origin_known",
+   "pickup_text": [
+    "A tablet of green stone, carved before Eldrath had a name.",
+    "Water still beads on it though it has left the lake.",
+    "",
+    "Mira may be able to read it."
+   ],
+   "translation": {
+    "short": "Mira translates the tablet. She does not want to keep it in her house afterwards.",
+    "xp": 3000,
+    "lines": [
+     "\"It's a warning,\" Mira says. \"Not a history. A warning.\"",
+     "",
+     "\"The people before Eldrath found something sleeping under the mountain.",
+     "Not dead. Not alive. Hollow, they call it. A hunger shaped like a door.",
+     "They could not kill it, so they bound it, and they forged the binding",
+     "into a ring of black metal so the binding could be carried and hidden.\"",
+     "",
+     "\"Your king's scholars dug up the binding and put it on his head.",
+     "The crown was never meant to make anyone immortal.",
+     "It was meant to keep the door shut. He wore the lock as a crown.\""
+    ]
+   }
+  },
+  {
+   "id": "broken_blade",
+   "name": "the Broken Blade of Severance",
+   "type": "quest",
+   "glyph": "*",
+   "color": "bright_white",
+   "level": 40,
+   "rarity": 0,
+   "cost": 0,
+   "unique_name": true,
+   "sets_flag": "has_broken_blade",
+   "desc": [
+    "Two pieces of a pale sword, broken across the fuller.",
+    "Thorne said it can cut the thread between a crown and the one who wears it.",
+    "Garrick the blacksmith in Ashwick could reforge it."
+   ],
+   "pickup_text": [
+    "The two halves of the Blade of Severance are cold and very light.",
+    "Whatever broke it was not a sword.",
+    "",
+    "Garrick in Ashwick has a forge, and he owes the old kingdom a debt."
+   ]
+  },
+  {
+   "id": "seal_fragment_1",
+   "name": "the First Fragment of the Final Seal",
+   "type": "quest",
+   "glyph": "*",
+   "color": "bright_magenta",
+   "level": 43,
+   "rarity": 0,
+   "cost": 0,
+   "unique_name": true,
+   "sets_flag": "frag1",
+   "pickup_text": [
+    "A curved shard of white stone, warm to the touch.",
+    "Runes run along its edge and stop where it broke.",
+    "There must be other pieces."
+   ]
+  },
+  {
+   "id": "seal_fragment_2",
+   "name": "the Second Fragment of the Final Seal",
+   "type": "quest",
+   "glyph": "*",
+   "color": "bright_magenta",
+   "level": 46,
+   "rarity": 0,
+   "cost": 0,
+   "unique_name": true,
+   "sets_flag": "frag2",
+   "pickup_text": [
+    "Another shard of the white seal. Its runes continue the first.",
+    "It hums when held near the other."
+   ]
+  },
+  {
+   "id": "seal_fragment_3",
+   "name": "the Third Fragment of the Final Seal",
+   "type": "quest",
+   "glyph": "*",
+   "color": "bright_magenta",
+   "level": 49,
+   "rarity": 0,
+   "cost": 0,
+   "unique_name": true,
+   "sets_flag": "frag3",
+   "pickup_text": [
+    "The last shard. Fitted together, the three pieces make a broken ring",
+    "of white stone the size of a cartwheel's hub.",
+    "",
+    "The ring is incomplete. Something written must finish it."
+   ]
+  },
+  {
+   "id": "codex_unbinding",
+   "name": "the Codex of Unbinding",
+   "type": "quest",
+   "glyph": "*",
+   "color": "bright_cyan",
+   "level": 60,
+   "rarity": 0,
+   "cost": 0,
+   "unique_name": true,
+   "sets_flag": "has_codex",
+   "readable": "codex",
+   "pickup_text": [
+    "The Herald carried a book bound in something that was once skin.",
+    "Its pages describe how the first binding was made, and how it can be made again.",
+    "",
+    "Read it (r) to learn the ritual."
+   ]
+  }
+ ],
+ "egos": [
+  {
+   "id": "slay_undead",
+   "name": "of Slay Undead",
+   "applies": [
+    "weapon",
+    "ammo"
+   ],
+   "level": 5,
+   "cost": 800,
+   "slay": {
+    "undead": 3
+   }
+  },
+  {
+   "id": "slay_evil",
+   "name": "of Slay Evil",
+   "applies": [
+    "weapon",
+    "ammo"
+   ],
+   "level": 10,
+   "cost": 900,
+   "slay": {
+    "evil": 2
+   }
+  },
+  {
+   "id": "slay_demon",
+   "name": "of Slay Demon",
+   "applies": [
+    "weapon",
+    "ammo"
+   ],
+   "level": 20,
+   "cost": 900,
+   "slay": {
+    "demon": 3
+   }
+  },
+  {
+   "id": "slay_dragon",
+   "name": "of Slay Dragon",
+   "applies": [
+    "weapon",
+    "ammo"
+   ],
+   "level": 30,
+   "cost": 1000,
+   "slay": {
+    "dragon": 3
+   }
+  },
+  {
+   "id": "slay_animal",
+   "name": "of Slay Animal",
+   "applies": [
+    "weapon",
+    "ammo"
+   ],
+   "level": 5,
+   "cost": 600,
+   "slay": {
+    "animal": 2
+   }
+  },
+  {
+   "id": "of_the_watch",
+   "name": "of the Last Watch",
+   "applies": [
+    "weapon"
+   ],
+   "level": 20,
+   "cost": 3000,
+   "to_h": 3,
+   "to_d": 3,
+   "stats": {
+    "str": 1,
+    "dex": 1
+   },
+   "free_act": true,
+   "see_invis": true,
+   "slay": {
+    "undead": 2
+   }
+  },
+  {
+   "id": "holy_avenger",
+   "name": "(Holy Avenger)",
+   "applies": [
+    "weapon"
+   ],
+   "level": 30,
+   "cost": 5000,
+   "to_h": 4,
+   "to_d": 4,
+   "stats": {
+    "wis": 2
+   },
+   "see_invis": true,
+   "resist": [
+    "dark"
+   ],
+   "slay": {
+    "evil": 2,
+    "undead": 3
+   }
+  },
+  {
+   "id": "defender",
+   "name": "(Defender)",
+   "applies": [
+    "weapon"
+   ],
+   "level": 40,
+   "cost": 6000,
+   "to_a": 8,
+   "resist": [
+    "fire",
+    "cold",
+    "elec",
+    "acid"
+   ],
+   "regen": true,
+   "free_act": true,
+   "see_invis": true
+  },
+  {
+   "id": "res_fire",
+   "name": "of Resist Fire",
+   "applies": [
+    "armor"
+   ],
+   "level": 5,
+   "cost": 300,
+   "resist": [
+    "fire"
+   ]
+  },
+  {
+   "id": "res_cold",
+   "name": "of Resist Cold",
+   "applies": [
+    "armor"
+   ],
+   "level": 5,
+   "cost": 300,
+   "resist": [
+    "cold"
+   ]
+  },
+  {
+   "id": "res_elec",
+   "name": "of Resist Lightning",
+   "applies": [
+    "armor"
+   ],
+   "level": 10,
+   "cost": 300,
+   "resist": [
+    "elec"
+   ]
+  },
+  {
+   "id": "res_dark",
+   "name": "of the Unlit Road",
+   "applies": [
+    "armor"
+   ],
+   "level": 20,
+   "cost": 800,
+   "resist": [
+    "dark"
+   ]
+  },
+  {
+   "id": "of_stealth",
+   "name": "of Stealth",
+   "applies": [
+    "armor"
+   ],
+   "level": 5,
+   "cost": 500,
+   "stealth": 2
+  },
+  {
+   "id": "of_elvenkind",
+   "name": "of Elvenkind",
+   "applies": [
+    "armor"
+   ],
+   "level": 40,
+   "cost": 4000,
+   "stealth": 2,
+   "resist": [
+    "fire",
+    "cold",
+    "elec",
+    "poison"
+   ]
+  },
+  {
+   "id": "of_seeing",
+   "name": "of Seeing",
+   "applies": [
+    "armor"
+   ],
+   "level": 15,
+   "cost": 1000,
+   "see_invis": true
+  },
+  {
+   "id": "of_free_action",
+   "name": "of Free Action",
+   "applies": [
+    "armor"
+   ],
+   "level": 15,
+   "cost": 1000,
+   "free_act": true
+  },
+  {
+   "id": "of_warding",
+   "name": "of Warding",
+   "applies": [
+    "armor"
+   ],
+   "level": 15,
+   "cost": 800,
+   "fear_immune": true,
+   "to_a": 3
+  },
+  {
+   "id": "of_power",
+   "name": "of Power",
+   "applies": [
+    "bow"
+   ],
+   "level": 20,
+   "cost": 1500,
+   "to_d": 5
+  },
+  {
+   "id": "of_accuracy",
+   "name": "of Accuracy",
+   "applies": [
+    "bow"
+   ],
+   "level": 10,
+   "cost": 1000,
+   "to_h": 8
+  }
+ ],
+ "flavors": {
+  "potion": [
+   "Azure",
+   "Black",
+   "Bubbling",
+   "Chartreuse",
+   "Clotted",
+   "Cloudy",
+   "Copper",
+   "Crimson",
+   "Dark Red",
+   "Gold",
+   "Green",
+   "Grey",
+   "Hazy",
+   "Indigo",
+   "Light Blue",
+   "Magenta",
+   "Murky",
+   "Oily",
+   "Orange",
+   "Pink",
+   "Puce",
+   "Silver",
+   "Smoky",
+   "Tangerine",
+   "Violet",
+   "Viscous",
+   "White",
+   "Yellow",
+   "Brackish",
+   "Pearly"
+  ],
+  "wand": [
+   "Aspen",
+   "Balsa",
+   "Banyan",
+   "Birch",
+   "Blackthorn",
+   "Bone",
+   "Cedar",
+   "Cypress",
+   "Dogwood",
+   "Elm",
+   "Hemlock",
+   "Ironwood",
+   "Maple",
+   "Oak",
+   "Rowan",
+   "Yew"
+  ],
+  "ring": [
+   "Agate",
+   "Amethyst",
+   "Bloodstone",
+   "Coral",
+   "Diamond",
+   "Emerald",
+   "Garnet",
+   "Jade",
+   "Jet",
+   "Moonstone",
+   "Obsidian",
+   "Onyx",
+   "Opal",
+   "Pearl",
+   "Ruby",
+   "Sapphire",
+   "Topaz"
+  ],
+  "amulet": [
+   "Amber",
+   "Bone",
+   "Bronze",
+   "Copper",
+   "Crystal",
+   "Ivory",
+   "Iron",
+   "Pewter",
+   "Silver",
+   "Tortoise Shell"
+  ],
+  "scroll": []
+ }
+}

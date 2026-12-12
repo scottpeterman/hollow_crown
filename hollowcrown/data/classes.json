@@ -1,0 +1,568 @@
+[
+ {
+  "id": "warrior",
+  "name": "Warrior",
+  "desc": "Heavy armour and steel. The most hit points, the most blows, no magic.",
+  "stats": {
+   "str": 17,
+   "dex": 14,
+   "con": 16,
+   "int": 8,
+   "wis": 9
+  },
+  "hit_die": 12,
+  "melee": 70,
+  "melee_lvl": 3.5,
+  "bows": 50,
+  "bows_lvl": 2.5,
+  "device": 20,
+  "device_lvl": 1.0,
+  "save": 18,
+  "save_lvl": 0.5,
+  "stealth": 2,
+  "search": 10,
+  "disarm": 25,
+  "trap_avoid": 0.0,
+  "crit": 7,
+  "blow_levels": [
+   10,
+   25,
+   40
+  ],
+  "shot_levels": [
+   30
+  ],
+  "kit": [
+   {
+    "kind": "long_sword"
+   },
+   {
+    "kind": "soft_leather"
+   },
+   {
+    "kind": "leather_shield"
+   },
+   {
+    "kind": "torch"
+   },
+   {
+    "kind": "cure_light",
+    "qty": 4
+   },
+   {
+    "kind": "phase_door",
+    "qty": 3
+   },
+   {
+    "kind": "word_of_recall"
+   }
+  ],
+  "bold_level": 15
+ },
+ {
+  "id": "ranger",
+  "name": "Ranger",
+  "desc": "Bow, tracking and survival. Extra shots, some nature magic later on.",
+  "stats": {
+   "str": 13,
+   "dex": 16,
+   "con": 13,
+   "int": 11,
+   "wis": 13
+  },
+  "hit_die": 9,
+  "melee": 55,
+  "melee_lvl": 2.5,
+  "bows": 72,
+  "bows_lvl": 4.0,
+  "device": 30,
+  "device_lvl": 1.5,
+  "save": 25,
+  "save_lvl": 0.7,
+  "stealth": 5,
+  "search": 25,
+  "disarm": 40,
+  "trap_avoid": 0.25,
+  "crit": 6,
+  "blow_levels": [
+   30
+  ],
+  "shot_levels": [
+   10,
+   25,
+   40
+  ],
+  "realm": "nature",
+  "cast_stat": "wis",
+  "spell_mult": 1.6,
+  "mana_mult": 0.6,
+  "mana_cost_mult": 1.0,
+  "kit": [
+   {
+    "kind": "short_sword"
+   },
+   {
+    "kind": "long_bow"
+   },
+   {
+    "kind": "arrow",
+    "qty": 50
+   },
+   {
+    "kind": "soft_leather"
+   },
+   {
+    "kind": "torch"
+   },
+   {
+    "kind": "nature_book_1"
+   },
+   {
+    "kind": "cure_light",
+    "qty": 3
+   },
+   {
+    "kind": "phase_door",
+    "qty": 3
+   },
+   {
+    "kind": "word_of_recall"
+   }
+  ]
+ },
+ {
+  "id": "rogue",
+  "name": "Rogue",
+  "desc": "Stealth, traps and critical strikes. Sneak attacks on sleeping foes deal triple damage.",
+  "stats": {
+   "str": 12,
+   "dex": 18,
+   "con": 12,
+   "int": 12,
+   "wis": 9
+  },
+  "hit_die": 8,
+  "melee": 60,
+  "melee_lvl": 3.0,
+  "bows": 58,
+  "bows_lvl": 3.0,
+  "device": 42,
+  "device_lvl": 1.8,
+  "save": 25,
+  "save_lvl": 0.7,
+  "stealth": 9,
+  "search": 40,
+  "disarm": 70,
+  "trap_avoid": 0.5,
+  "crit": 15,
+  "sneak": true,
+  "blow_levels": [
+   20,
+   40
+  ],
+  "shot_levels": [
+   35
+  ],
+  "kit": [
+   {
+    "kind": "rapier"
+   },
+   {
+    "kind": "short_bow"
+   },
+   {
+    "kind": "arrow",
+    "qty": 30
+   },
+   {
+    "kind": "soft_leather"
+   },
+   {
+    "kind": "torch"
+   },
+   {
+    "kind": "cure_light",
+    "qty": 3
+   },
+   {
+    "kind": "phase_door",
+    "qty": 5
+   },
+   {
+    "kind": "word_of_recall"
+   }
+  ]
+ },
+ {
+  "id": "mage",
+  "name": "Mage",
+  "desc": "Elemental and arcane sorcery. Fragile, but devastating once the books are gathered.",
+  "stats": {
+   "str": 8,
+   "dex": 13,
+   "con": 10,
+   "int": 18,
+   "wis": 10
+  },
+  "hit_die": 5,
+  "melee": 30,
+  "melee_lvl": 1.5,
+  "bows": 35,
+  "bows_lvl": 1.5,
+  "device": 55,
+  "device_lvl": 2.5,
+  "save": 35,
+  "save_lvl": 1.0,
+  "stealth": 4,
+  "search": 20,
+  "disarm": 35,
+  "trap_avoid": 0.1,
+  "crit": 2,
+  "blow_levels": [],
+  "shot_levels": [],
+  "realm": "arcane",
+  "cast_stat": "int",
+  "spell_mult": 1.0,
+  "mana_mult": 1.0,
+  "mana_cost_mult": 1.0,
+  "kit": [
+   {
+    "kind": "dagger"
+   },
+   {
+    "kind": "wand_magic_missile"
+   },
+   {
+    "kind": "robe"
+   },
+   {
+    "kind": "torch"
+   },
+   {
+    "kind": "magic_book_1"
+   },
+   {
+    "kind": "cure_light",
+    "qty": 3
+   },
+   {
+    "kind": "phase_door",
+    "qty": 5
+   },
+   {
+    "kind": "word_of_recall"
+   }
+  ]
+ },
+ {
+  "id": "cleric",
+  "name": "Cleric",
+  "desc": "Healing, protection and the undoing of the dead. Holy strikes against undead and evil.",
+  "stats": {
+   "str": 13,
+   "dex": 10,
+   "con": 13,
+   "int": 9,
+   "wis": 18
+  },
+  "hit_die": 8,
+  "melee": 48,
+  "melee_lvl": 2.5,
+  "bows": 30,
+  "bows_lvl": 1.5,
+  "device": 45,
+  "device_lvl": 2.0,
+  "save": 40,
+  "save_lvl": 1.1,
+  "stealth": 3,
+  "search": 15,
+  "disarm": 25,
+  "trap_avoid": 0.0,
+  "crit": 3,
+  "holy_strike": true,
+  "blow_levels": [
+   25
+  ],
+  "shot_levels": [],
+  "realm": "divine",
+  "cast_stat": "wis",
+  "spell_mult": 1.0,
+  "mana_mult": 0.9,
+  "mana_cost_mult": 1.0,
+  "kit": [
+   {
+    "kind": "mace"
+   },
+   {
+    "kind": "soft_leather"
+   },
+   {
+    "kind": "leather_shield"
+   },
+   {
+    "kind": "torch"
+   },
+   {
+    "kind": "divine_book_1"
+   },
+   {
+    "kind": "cure_light",
+    "qty": 3
+   },
+   {
+    "kind": "phase_door",
+    "qty": 2
+   },
+   {
+    "kind": "word_of_recall"
+   }
+  ]
+ },
+ {
+  "id": "paladin",
+  "name": "Paladin",
+  "desc": "A holy warrior. Strong in melee, blessed against the dead, a little divine magic.",
+  "stats": {
+   "str": 16,
+   "dex": 12,
+   "con": 15,
+   "int": 8,
+   "wis": 15
+  },
+  "hit_die": 11,
+  "melee": 66,
+  "melee_lvl": 3.2,
+  "bows": 35,
+  "bows_lvl": 1.5,
+  "device": 25,
+  "device_lvl": 1.0,
+  "save": 30,
+  "save_lvl": 0.9,
+  "stealth": 2,
+  "search": 10,
+  "disarm": 20,
+  "trap_avoid": 0.0,
+  "crit": 5,
+  "holy_strike": true,
+  "blow_levels": [
+   15,
+   35
+  ],
+  "shot_levels": [],
+  "realm": "divine",
+  "cast_stat": "wis",
+  "spell_mult": 1.5,
+  "mana_mult": 0.55,
+  "mana_cost_mult": 1.0,
+  "kit": [
+   {
+    "kind": "long_sword"
+   },
+   {
+    "kind": "hard_leather"
+   },
+   {
+    "kind": "leather_shield"
+   },
+   {
+    "kind": "torch"
+   },
+   {
+    "kind": "divine_book_1"
+   },
+   {
+    "kind": "cure_light",
+    "qty": 3
+   },
+   {
+    "kind": "phase_door",
+    "qty": 2
+   },
+   {
+    "kind": "word_of_recall"
+   }
+  ],
+  "bold_level": 20
+ },
+ {
+  "id": "druid",
+  "name": "Druid",
+  "desc": "Nature magic and shapeshifting. Calls lightning, binds foes, takes the shape of a great bear.",
+  "stats": {
+   "str": 11,
+   "dex": 12,
+   "con": 13,
+   "int": 11,
+   "wis": 18
+  },
+  "hit_die": 7,
+  "melee": 42,
+  "melee_lvl": 2.0,
+  "bows": 40,
+  "bows_lvl": 2.0,
+  "device": 45,
+  "device_lvl": 2.0,
+  "save": 38,
+  "save_lvl": 1.0,
+  "stealth": 6,
+  "search": 30,
+  "disarm": 30,
+  "trap_avoid": 0.15,
+  "crit": 3,
+  "blow_levels": [],
+  "shot_levels": [],
+  "realm": "nature",
+  "cast_stat": "wis",
+  "spell_mult": 1.0,
+  "mana_mult": 1.0,
+  "mana_cost_mult": 1.0,
+  "kit": [
+   {
+    "kind": "quarterstaff"
+   },
+   {
+    "kind": "soft_leather"
+   },
+   {
+    "kind": "torch"
+   },
+   {
+    "kind": "nature_book_1"
+   },
+   {
+    "kind": "cure_light",
+    "qty": 3
+   },
+   {
+    "kind": "phase_door",
+    "qty": 3
+   },
+   {
+    "kind": "word_of_recall"
+   }
+  ]
+ },
+ {
+  "id": "spellblade",
+  "name": "Spellblade",
+  "desc": "Sword in one hand, arcane fire in the other. Learns arcane spells later than a mage.",
+  "stats": {
+   "str": 14,
+   "dex": 15,
+   "con": 13,
+   "int": 15,
+   "wis": 9
+  },
+  "hit_die": 9,
+  "melee": 60,
+  "melee_lvl": 3.0,
+  "bows": 40,
+  "bows_lvl": 2.0,
+  "device": 45,
+  "device_lvl": 2.0,
+  "save": 30,
+  "save_lvl": 0.9,
+  "stealth": 4,
+  "search": 20,
+  "disarm": 35,
+  "trap_avoid": 0.1,
+  "crit": 6,
+  "blow_levels": [
+   20,
+   40
+  ],
+  "shot_levels": [],
+  "realm": "arcane",
+  "cast_stat": "int",
+  "spell_mult": 1.4,
+  "mana_mult": 0.65,
+  "mana_cost_mult": 1.0,
+  "kit": [
+   {
+    "kind": "short_sword"
+   },
+   {
+    "kind": "soft_leather"
+   },
+   {
+    "kind": "torch"
+   },
+   {
+    "kind": "magic_book_1"
+   },
+   {
+    "kind": "cure_light",
+    "qty": 3
+   },
+   {
+    "kind": "phase_door",
+    "qty": 3
+   },
+   {
+    "kind": "word_of_recall"
+   }
+  ]
+ },
+ {
+  "id": "warlock",
+  "name": "Warlock",
+  "desc": "Forbidden magic drawn from what lies beneath. Powerful spells that feed your corruption.",
+  "stats": {
+   "str": 9,
+   "dex": 12,
+   "con": 12,
+   "int": 17,
+   "wis": 12
+  },
+  "hit_die": 6,
+  "melee": 35,
+  "melee_lvl": 1.8,
+  "bows": 35,
+  "bows_lvl": 1.5,
+  "device": 50,
+  "device_lvl": 2.3,
+  "save": 32,
+  "save_lvl": 1.0,
+  "stealth": 4,
+  "search": 20,
+  "disarm": 30,
+  "trap_avoid": 0.1,
+  "crit": 3,
+  "blow_levels": [],
+  "shot_levels": [],
+  "start_corruption": 5,
+  "realm": "forbidden",
+  "cast_stat": "int",
+  "spell_mult": 1.0,
+  "mana_mult": 1.1,
+  "mana_cost_mult": 1.0,
+  "kit": [
+   {
+    "kind": "dagger"
+   },
+   {
+    "kind": "wand_magic_missile"
+   },
+   {
+    "kind": "robe"
+   },
+   {
+    "kind": "torch"
+   },
+   {
+    "kind": "forbidden_book_1"
+   },
+   {
+    "kind": "cure_light",
+    "qty": 3
+   },
+   {
+    "kind": "phase_door",
+    "qty": 4
+   },
+   {
+    "kind": "word_of_recall"
+   }
+  ]
+ }
+]

@@ -1,0 +1,439 @@
+{
+ "journals": [
+  {
+   "id": "j1_watchman",
+   "act": 1,
+   "order": 1,
+   "title": "A watchman's log (first winter)",
+   "text": [
+    "Third week of frost.",
+    "",
+    "Ordered to double the watch on the lower stair. Nobody says why.",
+    "The scholars came up from below again today, carrying something under a cloth.",
+    "Captain says not to look at it. I didn't. I felt it look at me, though.",
+    "",
+    "- Aldo, east watch"
+   ]
+  },
+  {
+   "id": "j1_quartermaster",
+   "act": 1,
+   "order": 2,
+   "title": "Quartermaster's ledger, final page",
+   "text": [
+    "Salt pork: 40 barrels. Flour: 12 sacks. Lamp oil: low.",
+    "",
+    "Men reporting sick: 31.",
+    "Men reporting dead: 9.",
+    "Men reporting dead and still on duty: 4.",
+    "",
+    "I have stopped writing the totals. They do not add up any more."
+   ]
+  },
+  {
+   "id": "j1_letter_home",
+   "act": 1,
+   "order": 3,
+   "title": "An unsent letter",
+   "text": [
+    "My dear Wenna,",
+    "",
+    "They say the king is ill. They say the scholars have found a cure,",
+    "an old crown from under the mountain, and when he puts it on he will",
+    "live forever and we will all live forever under him.",
+    "",
+    "I don't want to live forever. I want to come home in the spring.",
+    "",
+    "Kiss the boy for me. Tell him his father is guarding the king."
+   ]
+  },
+  {
+   "id": "j1_gate_order",
+   "act": 1,
+   "order": 4,
+   "title": "Orders to the Gate",
+   "text": [
+    "BY ORDER OF THE MARSHAL",
+    "",
+    "The inner gate is to be sealed at dusk.",
+    "No one is to pass in either direction.",
+    "The garrison of the gate will remain at its post until relieved.",
+    "",
+    "(Below, in a different hand:)",
+    "We will not be relieved. Thorne knows it. We hold anyway."
+   ]
+  },
+  {
+   "id": "j2_baker",
+   "act": 2,
+   "order": 1,
+   "title": "Scratched into an oven door",
+   "text": [
+    "Day 11 since the gate. Water from the cistern. Bread for the street as long as the flour lasts.",
+    "",
+    "Day 30. The flour is gone. Mother Ysmay says the king will come for us.",
+    "",
+    "Day 59. The dead in the chapel got up and sat in the pews.",
+    "They're very quiet. I don't think they mean any harm.",
+    "",
+    "Day 60. I was wrong."
+   ]
+  },
+  {
+   "id": "j2_queen_diary",
+   "act": 2,
+   "order": 2,
+   "title": "Pages from the queen's diary",
+   "text": [
+    "He wears it to bed now. He says he can hear it in his sleep, and that it is",
+    "telling him how to save us. I asked him what it says. He wouldn't look at me.",
+    "",
+    "The gate to the lower city closes tomorrow. Twelve thousand people.",
+    "He says they will be safe there. He says they will feed it, and it will keep him",
+    "alive, and he will keep them alive. He said it like a sum. Like a ledger.",
+    "",
+    "I am going down with them. If he wants to feed something, he can feed me."
+   ]
+  },
+  {
+   "id": "j2_ysmay",
+   "act": 2,
+   "order": 3,
+   "title": "Mother Ysmay's sermon notes",
+   "text": [
+    "The dead are not damned. They are kept.",
+    "",
+    "Something holds them here. Not God; God would let them go.",
+    "Something hungry, that needs them close the way a fire needs wood.",
+    "",
+    "If I cannot free them, I will at least keep them company.",
+    "And if the only company they want is more of the dead, then God forgive me,",
+    "I will make more."
+   ]
+  },
+  {
+   "id": "j2_census",
+   "act": 2,
+   "order": 4,
+   "manuscript": true,
+   "title": "A census of the lower city (translated)",
+   "text": [
+    "The court script is cramped and formal. Mira reads it slowly.",
+    "",
+    "\"It's a list of households. Street by street. Every name, every age.\"",
+    "\"The last column is headed 'Allotment'. A date beside each family.\"",
+    "",
+    "\"It's a rota. The order the king would... use them in.\"",
+    "",
+    "Mira puts the page down and does not pick it up again."
+   ]
+  },
+  {
+   "id": "j3_surveyor",
+   "act": 3,
+   "order": 1,
+   "title": "Royal survey, river section",
+   "text": [
+    "Day 4 below the city. The river runs north under the mountain, against all sense.",
+    "",
+    "Found worked stone at the lake edge. Not Eldrathi. Not anything.",
+    "The carvings all show the same thing: an eye, and a ring held over it.",
+    "",
+    "Grandmaster Ilvane is delighted. He says we have found the 'source'.",
+    "The men are not delighted. The men want to go home."
+   ]
+  },
+  {
+   "id": "j3_ilvane",
+   "act": 3,
+   "order": 2,
+   "title": "Grandmaster Ilvane's notebook",
+   "text": [
+    "The ring is not an ornament. It is an instrument.",
+    "",
+    "It has a function, and its function is holding. What it holds I cannot say;",
+    "the drowned script calls it only 'the Hollow' and 'that which hungers through'.",
+    "",
+    "But a thing that holds can be made to hold other things.",
+    "A life. A kingdom. A king who does not want to let go of either.",
+    "",
+    "I will make him immortal. History will forgive the rest."
+   ]
+  },
+  {
+   "id": "j3_drowned_hymn",
+   "act": 3,
+   "order": 3,
+   "manuscript": true,
+   "title": "A drowned hymn (translated)",
+   "text": [
+    "Mira translates the pre-Eldrathi verses with growing unease.",
+    "",
+    "\"Keep it blind, keep it below,",
+    "keep the lock upon the door.",
+    "One who wears the lock is kept;",
+    "one who breaks the lock is more.\"",
+    "",
+    "\"'More'?\" you ask. Mira shakes her head. \"Their word means 'opened'.",
+    "Or 'eaten'. It means both.\""
+   ]
+  },
+  {
+   "id": "j3_last_scholar",
+   "act": 3,
+   "order": 4,
+   "title": "Abandoned camp notes",
+   "text": [
+    "They took the ring up to the king this morning. Ilvane carried it himself.",
+    "",
+    "The leviathan watched us leave. It has no eyes. It watched anyway.",
+    "",
+    "Before we lifted the ring from its pedestal, the water was warm.",
+    "It is very cold now."
+   ]
+  },
+  {
+   "id": "j4_thorne_order",
+   "act": 4,
+   "order": 1,
+   "title": "Marshal Thorne's general order",
+   "text": [
+    "To the officers of the royal army.",
+    "",
+    "The king is no longer the king. You have seen what he did to the lower city.",
+    "",
+    "At midnight we take the throne room. I carry the Blade of Severance, forged in secret",
+    "for this purpose; it will cut the crown from him and leave him a mortal man.",
+    "",
+    "Do not harm him. He was our king. Let him die as one.",
+    "",
+    "- T."
+   ]
+  },
+  {
+   "id": "j4_survivor",
+   "act": 4,
+   "order": 2,
+   "title": "A rebel's last entry",
+   "text": [
+    "We failed.",
+    "",
+    "Thorne reached him. Struck true. The blade bit.",
+    "And the crown simply... held on. The blade broke. The king laughed.",
+    "",
+    "Destroying his body cannot destroy the crown. The crown would just wear someone else.",
+    "We needed something more than a sword. We needed to know what we were cutting.",
+    "",
+    "Thorne fled downward. They say he opened the gate to the depths and offered",
+    "himself to what lives there, in exchange for the power to try again."
+   ]
+  },
+  {
+   "id": "j4_legion",
+   "act": 4,
+   "order": 3,
+   "title": "Ashen Legion standing orders",
+   "text": [
+    "The Legion holds the citadel.",
+    "The Legion yields to the bearer of the royal seal.",
+    "The Legion does not ask what the war is for.",
+    "",
+    "(Scrawled beneath, recently:)",
+    "Captain Hollis asks. Quietly. Every night."
+   ]
+  },
+  {
+   "id": "j4_forge",
+   "act": 4,
+   "order": 4,
+   "manuscript": true,
+   "title": "A smith's mark (translated)",
+   "text": [
+    "A forging record in old trade script. Mira reads it to Garrick, who stands",
+    "in the doorway and does not interrupt.",
+    "",
+    "\"'The Blade of Severance, made in secret at the seventh forge by",
+    "Hendric Garrickson, for the Marshal. It cuts what binds. It does not kill.'\"",
+    "",
+    "Garrick says nothing for a long time. \"Hendric was my grandfather's grandfather.\""
+   ]
+  },
+  {
+   "id": "j5_corvin_1",
+   "act": 5,
+   "order": 1,
+   "title": "Corvin Hale's notes, page 1",
+   "text": [
+    "If someone finds these, I am likely dead, or worse.",
+    "",
+    "The final seal was the scholars' failsafe. Ilvane broke it in three when he",
+    "realised what the crown was keeping out; he wanted no one able to reverse his work.",
+    "",
+    "The fragments are here, in the prison, among the ones who cannot die.",
+    "The Warden guards them without knowing what they are."
+   ]
+  },
+  {
+   "id": "j5_corvin_2",
+   "act": 5,
+   "order": 2,
+   "title": "Corvin Hale's notes, page 2",
+   "text": [
+    "I had it backwards.",
+    "",
+    "I thought the crown was keeping the king alive.",
+    "The king is keeping the thing beneath us alive. Or rather, keeping it close.",
+    "As long as he wears the crown, the Hollow feeds through him, and waits.",
+    "",
+    "Kill him carelessly, and the door opens.",
+    "",
+    "Whatever happens, do not let him see the sky."
+   ]
+  },
+  {
+   "id": "j5_prisoner",
+   "act": 5,
+   "order": 3,
+   "title": "Words scratched by a prisoner",
+   "text": [
+    "I have counted three hundred winters by the warmth of the wall.",
+    "I have forgotten my wife's face. I have not forgotten her name.",
+    "",
+    "Elsbeth. Elsbeth. Elsbeth.",
+    "",
+    "If anyone reads this, say it for me. I'm afraid I'll forget it too."
+   ]
+  },
+  {
+   "id": "j5_warden",
+   "act": 5,
+   "order": 4,
+   "manuscript": true,
+   "title": "The Warden's charge (translated)",
+   "text": [
+    "\"'You will keep them. You will not let them die. You will not let them leave.",
+    "This charge does not end with your life.'\"",
+    "",
+    "Mira looks up. \"It's signed by the king. Before the crown.",
+    "He wrote this before he ever put it on. He was already planning it.\""
+   ]
+  },
+  {
+   "id": "j6_seraph",
+   "act": 6,
+   "order": 1,
+   "title": "A feather inscribed with light",
+   "text": [
+    "The words are burned into the vane of a vast feather.",
+    "",
+    "We were set here to watch the binding. We watched for an age of the world.",
+    "When the binding was lifted and carried away, we looked down into the Hollow",
+    "for the first time, and some of us did not look away.",
+    "",
+    "Those who fell call it freedom. It is only a larger hunger."
+   ]
+  },
+  {
+   "id": "j6_herald",
+   "act": 6,
+   "order": 2,
+   "title": "Inscription on the threshold",
+   "text": [
+    "THE HERALD GOES BEFORE.",
+    "THE HERALD SPEAKS THE NAMES OF THE FIRST TO BE EATEN.",
+    "THE HERALD WAITS FOR THE DOOR.",
+    "",
+    "Below, smaller, much older, in the drowned script:",
+    "the door is shut by a sealed ring, a severed bearer, and a word."
+   ]
+  },
+  {
+   "id": "j6_dragon",
+   "act": 6,
+   "order": 3,
+   "manuscript": true,
+   "title": "Draconic runes (translated)",
+   "text": [
+    "Mira works on it for two days.",
+    "",
+    "\"'We guarded the binding, before the small ones took it. Now we guard nothing.",
+    "We sleep, and in our sleep we feel the door breathe.'\"",
+    "",
+    "\"Dragons,\" Mira says faintly. \"Dragons, keeping a diary.\""
+   ]
+  },
+  {
+   "id": "j7_nursery",
+   "act": 7,
+   "order": 1,
+   "title": "A drawing in a nursery",
+   "text": [
+    "A child's drawing in charcoal: a tall man with a crown, a woman, two children,",
+    "a dog. All smiling. The sun in the corner, with rays like a hedgehog.",
+    "",
+    "Underneath, in careful letters: MY FATHER IS THE BEST KING."
+   ]
+  },
+  {
+   "id": "j7_aldren_young",
+   "act": 7,
+   "order": 2,
+   "title": "The king's private journal (early)",
+   "text": [
+    "The northern lords signed today. Seven kingdoms, one peace.",
+    "Isolde says I should be proud. I am mostly tired.",
+    "",
+    "I keep thinking: I have built something that will outlast me.",
+    "Then I think: it will outlast me. I will not see what it becomes.",
+    "",
+    "I don't know why that frightens me so much."
+   ]
+  },
+  {
+   "id": "j7_aldren_fear",
+   "act": 7,
+   "order": 3,
+   "title": "The king's private journal (late)",
+   "text": [
+    "The physicians say a year. Perhaps two.",
+    "",
+    "Ilvane says there is another way. He says it gently, as if he expects me to refuse.",
+    "I should refuse.",
+    "",
+    "I have a kingdom. I have children. I have so much left to do.",
+    "Just a little more time. That is all I am asking for."
+   ]
+  },
+  {
+   "id": "j7_aldren_last",
+   "act": 7,
+   "order": 4,
+   "title": "The king's private journal (last entry)",
+   "text": [
+    "Isolde has gone down to the city. She will not come back up.",
+    "Seraphine stays, and watches me, and does not speak.",
+    "",
+    "The crown tells me this is necessary. The crown is very patient. It explains things.",
+    "",
+    "Sometimes, in the mornings, before it wakes, I remember that I was afraid to die,",
+    "and I cannot remember why. Dying seems so small now.",
+    "",
+    "I would give anything to be that afraid again."
+   ]
+  },
+  {
+   "id": "j7_court_record",
+   "act": 7,
+   "order": 5,
+   "manuscript": true,
+   "title": "The last court record (translated)",
+   "text": [
+    "\"'In the presence of the king, the court of Eldrath was this day dissolved.",
+    "All members are to remain in attendance. Indefinitely.'\"",
+    "",
+    "Mira's voice is steady but her hands are not. \"They're still in there, aren't they?",
+    "Still standing where he told them to stand.\""
+   ]
+  }
+ ]
+}

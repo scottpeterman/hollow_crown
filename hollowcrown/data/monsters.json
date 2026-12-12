@@ -1,0 +1,3571 @@
+[
+ {
+  "id": "giant_rat",
+  "name": "giant rat",
+  "glyph": "r",
+  "color": "yellow",
+  "level": 1,
+  "hp": "2d4",
+  "ac": 7,
+  "speed": 11,
+  "exp": 6,
+  "sleep": 20,
+  "erratic": 30,
+  "kin": "rat",
+  "flags": [
+   "animal",
+   "group"
+  ],
+  "blows": [
+   [
+    "BITE",
+    "1d3"
+   ]
+  ],
+  "desc": "A rat the size of a cat, fat on things best not imagined."
+ },
+ {
+  "id": "cave_spider",
+  "name": "cave spider",
+  "glyph": "S",
+  "color": "bright_black",
+  "level": 2,
+  "hp": "1d5",
+  "ac": 16,
+  "speed": 12,
+  "exp": 6,
+  "sleep": 10,
+  "flags": [
+   "animal",
+   "group"
+  ],
+  "blows": [
+   [
+    "BITE",
+    "1d4",
+    "POISON"
+   ]
+  ],
+  "desc": "Pale, quick and numerous."
+ },
+ {
+  "id": "kobold",
+  "name": "kobold",
+  "glyph": "k",
+  "color": "green",
+  "level": 2,
+  "hp": "3d7",
+  "ac": 16,
+  "speed": 10,
+  "exp": 12,
+  "sleep": 30,
+  "kin": "kobold",
+  "flags": [
+   "evil"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "1d8"
+   ]
+  ],
+  "drop": {
+   "chance": 0.3,
+   "gold": 0.4
+  },
+  "desc": "Small, dog-faced scavengers who moved into the cellars after the humans left."
+ },
+ {
+  "id": "giant_centipede",
+  "name": "giant centipede",
+  "glyph": "c",
+  "color": "bright_yellow",
+  "level": 3,
+  "hp": "4d8",
+  "ac": 12,
+  "speed": 11,
+  "exp": 14,
+  "sleep": 30,
+  "erratic": 20,
+  "flags": [
+   "animal"
+  ],
+  "blows": [
+   [
+    "BITE",
+    "1d3"
+   ],
+   [
+    "STING",
+    "1d3"
+   ]
+  ],
+  "desc": "A yard of legs and appetite."
+ },
+ {
+  "id": "cutpurse",
+  "name": "cutpurse",
+  "glyph": "p",
+  "color": "blue",
+  "level": 3,
+  "hp": "6d8",
+  "ac": 16,
+  "speed": 11,
+  "exp": 20,
+  "sleep": 20,
+  "flags": [
+   "evil"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "1d5"
+   ],
+   [
+    "TOUCH",
+    "0d0",
+    "EAT_GOLD"
+   ]
+  ],
+  "drop": {
+   "chance": 0.2,
+   "gold": 0.8
+  },
+  "desc": "Bandits work the upper halls, robbing grave-robbers."
+ },
+ {
+  "id": "skeleton",
+  "name": "skeleton",
+  "glyph": "s",
+  "color": "white",
+  "level": 5,
+  "hp": "6d8",
+  "ac": 26,
+  "speed": 10,
+  "exp": 32,
+  "sleep": 5,
+  "kin": "dead",
+  "flags": [
+   "undead",
+   "evil"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "1d7"
+   ]
+  ],
+  "desc": "A soldier of Eldrath, still at his post."
+ },
+ {
+  "id": "kobold_shaman",
+  "name": "kobold shaman",
+  "glyph": "k",
+  "color": "magenta",
+  "level": 4,
+  "hp": "5d8",
+  "ac": 16,
+  "speed": 10,
+  "exp": 24,
+  "sleep": 30,
+  "kin": "kobold",
+  "flags": [
+   "evil",
+   "ranged"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "1d6"
+   ]
+  ],
+  "spells": {
+   "freq": 5,
+   "list": [
+    "bolt:arcane:2d4"
+   ]
+  },
+  "drop": {
+   "chance": 0.4,
+   "gold": 0.4
+  },
+  "desc": "A kobold wearing a dead man's spectacles and a great many charms."
+ },
+ {
+  "id": "large_kobold",
+  "name": "large kobold",
+  "glyph": "k",
+  "color": "blue",
+  "level": 5,
+  "hp": "10d9",
+  "ac": 32,
+  "speed": 10,
+  "exp": 36,
+  "sleep": 30,
+  "kin": "kobold",
+  "flags": [
+   "evil"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "1d10"
+   ]
+  ],
+  "drop": {
+   "chance": 0.4,
+   "gold": 0.5
+  },
+  "desc": "A man-sized kobold with a borrowed helmet."
+ },
+ {
+  "id": "kobold_archer",
+  "name": "kobold archer",
+  "glyph": "k",
+  "color": "bright_green",
+  "level": 6,
+  "hp": "8d8",
+  "ac": 20,
+  "speed": 10,
+  "exp": 40,
+  "sleep": 30,
+  "kin": "kobold",
+  "flags": [
+   "evil",
+   "ranged"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "1d6"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "arrow:1d8"
+   ]
+  },
+  "drop": {
+   "chance": 0.4,
+   "gold": 0.4
+  },
+  "desc": "It has learned to shoot from the dark."
+ },
+ {
+  "id": "carrion_hound",
+  "name": "carrion hound",
+  "glyph": "C",
+  "color": "green",
+  "level": 7,
+  "hp": "8d8",
+  "ac": 25,
+  "speed": 12,
+  "exp": 44,
+  "sleep": 20,
+  "flags": [
+   "animal",
+   "group"
+  ],
+  "blows": [
+   [
+    "BITE",
+    "1d8"
+   ]
+  ],
+  "desc": "Thin dogs that followed the dead down into the dark and never came back up."
+ },
+ {
+  "id": "grave_rat",
+  "name": "grave rat",
+  "glyph": "r",
+  "color": "magenta",
+  "level": 7,
+  "hp": "5d7",
+  "ac": 18,
+  "speed": 12,
+  "exp": 32,
+  "sleep": 10,
+  "erratic": 20,
+  "kin": "rat",
+  "flags": [
+   "animal",
+   "group"
+  ],
+  "blows": [
+   [
+    "BITE",
+    "1d6",
+    "POISON"
+   ]
+  ],
+  "desc": "Its eyes reflect a light that isn't there."
+ },
+ {
+  "id": "skeleton_archer",
+  "name": "skeleton archer",
+  "glyph": "s",
+  "color": "bright_white",
+  "level": 8,
+  "hp": "10d8",
+  "ac": 30,
+  "speed": 10,
+  "exp": 60,
+  "sleep": 5,
+  "kin": "dead",
+  "flags": [
+   "undead",
+   "evil",
+   "ranged"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "1d6"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "arrow:2d6"
+   ]
+  },
+  "desc": "The bowstring is gut, and new."
+ },
+ {
+  "id": "barrow_wight",
+  "name": "barrow wight",
+  "glyph": "W",
+  "color": "white",
+  "level": 9,
+  "hp": "12d8",
+  "ac": 30,
+  "speed": 10,
+  "exp": 80,
+  "sleep": 10,
+  "kin": "dead",
+  "flags": [
+   "undead",
+   "evil"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "1d8"
+   ],
+   [
+    "TOUCH",
+    "0d0",
+    "TERRIFY"
+   ]
+  ],
+  "spells": {
+   "freq": 8,
+   "list": [
+    "scare",
+    "darkness"
+   ]
+  },
+  "drop": {
+   "chance": 0.5,
+   "gold": 0.5
+  },
+  "desc": "A noble of the first court, buried with his treasure and his grudges."
+ },
+ {
+  "id": "old_vosk",
+  "name": "Old Vosk, the Rat King",
+  "glyph": "r",
+  "color": "bright_red",
+  "level": 6,
+  "hp": "20d10",
+  "ac": 24,
+  "speed": 12,
+  "exp": 240,
+  "sleep": 10,
+  "appear": 0.25,
+  "kin": "rat",
+  "flags": [
+   "animal",
+   "unique",
+   "evil"
+  ],
+  "blows": [
+   [
+    "BITE",
+    "1d10",
+    "POISON"
+   ],
+   [
+    "BITE",
+    "1d10"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "summon:giant_rat:4"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 2,
+   "good": true,
+   "gold": 1.0
+  },
+  "desc": "Seven rats with their tails knotted together, and one mind between them."
+ },
+ {
+  "id": "bram_cutthroat",
+  "name": "Bram the Cutthroat",
+  "glyph": "p",
+  "color": "bright_red",
+  "level": 9,
+  "hp": "22d10",
+  "ac": 30,
+  "speed": 12,
+  "exp": 360,
+  "sleep": 20,
+  "appear": 0.25,
+  "flags": [
+   "evil",
+   "unique"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "2d6"
+   ],
+   [
+    "HIT",
+    "2d6"
+   ],
+   [
+    "TOUCH",
+    "0d0",
+    "EAT_GOLD"
+   ]
+  ],
+  "spells": {
+   "freq": 6,
+   "list": [
+    "blink"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 2,
+   "good": true,
+   "gold": 1.0
+  },
+  "desc": "He came down for the old king's gold. He stayed because he can't find the way out."
+ },
+ {
+  "id": "gatekeeper",
+  "name": "the Gatekeeper",
+  "glyph": "K",
+  "color": "bright_red",
+  "level": 12,
+  "hp": "25d10",
+  "ac": 45,
+  "speed": 10,
+  "exp": 300,
+  "sleep": 0,
+  "flags": [
+   "undead",
+   "evil",
+   "unique",
+   "boss"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "2d8"
+   ],
+   [
+    "HIT",
+    "2d8"
+   ],
+   [
+    "BASH",
+    "1d10",
+    "TERRIFY"
+   ]
+  ],
+  "spells": {
+   "freq": 6,
+   "list": [
+    "summon:skeleton:2",
+    "scare"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 2,
+   "good": true,
+   "gold": 1.0,
+   "items": [
+    "royal_seal_1"
+   ]
+  },
+  "on_death": {
+   "flag": "gatekeeper_dead",
+   "unlock_stairs": true,
+   "dialog": "gatekeeper_death"
+  },
+  "desc": "An undead knight in the black and gold of Eldrath. He has held this gate for three hundred years."
+ },
+ {
+  "id": "weeping_ghost",
+  "name": "weeping ghost",
+  "glyph": "G",
+  "color": "blue",
+  "level": 11,
+  "hp": "8d8",
+  "ac": 20,
+  "speed": 11,
+  "exp": 30,
+  "sleep": 10,
+  "erratic": 30,
+  "kin": "dead",
+  "flags": [
+   "undead",
+   "evil",
+   "pass_wall",
+   "invisible"
+  ],
+  "immune": [
+   "poison",
+   "cold"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "1d6",
+    "TERRIFY"
+   ]
+  ],
+  "desc": "It is looking for someone. It is not you."
+ },
+ {
+  "id": "grave_hound",
+  "name": "grave hound",
+  "glyph": "C",
+  "color": "bright_black",
+  "level": 12,
+  "hp": "10d10",
+  "ac": 30,
+  "speed": 12,
+  "exp": 35,
+  "sleep": 20,
+  "kin": "dead",
+  "flags": [
+   "animal",
+   "undead",
+   "group"
+  ],
+  "resist": [
+   "cold"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "BITE",
+    "1d8"
+   ],
+   [
+    "BITE",
+    "1d8"
+   ]
+  ],
+  "desc": "The palace dogs, still guarding the palace."
+ },
+ {
+  "id": "ghoul",
+  "name": "ghoul",
+  "glyph": "z",
+  "color": "bright_white",
+  "level": 13,
+  "hp": "15d9",
+  "ac": 30,
+  "speed": 10,
+  "exp": 50,
+  "sleep": 20,
+  "kin": "dead",
+  "flags": [
+   "undead",
+   "evil"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "CLAW",
+    "1d4",
+    "PARALYZE"
+   ],
+   [
+    "CLAW",
+    "1d4",
+    "PARALYZE"
+   ],
+   [
+    "BITE",
+    "1d6"
+   ]
+  ],
+  "drop": {
+   "chance": 0.3,
+   "gold": 0.3
+  },
+  "desc": "Entombed alive, they learned to eat what was entombed with them."
+ },
+ {
+  "id": "carrion_crawler",
+  "name": "carrion crawler",
+  "glyph": "c",
+  "color": "green",
+  "level": 13,
+  "hp": "10d10",
+  "ac": 30,
+  "speed": 10,
+  "exp": 45,
+  "sleep": 30,
+  "flags": [
+   "animal"
+  ],
+  "blows": [
+   [
+    "STING",
+    "1d4",
+    "PARALYZE"
+   ],
+   [
+    "STING",
+    "1d4",
+    "PARALYZE"
+   ]
+  ],
+  "desc": "A many-legged scavenger with a ring of paralysing tendrils."
+ },
+ {
+  "id": "corrupted_priest",
+  "name": "corrupted priest",
+  "glyph": "p",
+  "color": "magenta",
+  "level": 14,
+  "hp": "14d10",
+  "ac": 30,
+  "speed": 10,
+  "exp": 60,
+  "sleep": 20,
+  "kin": "court",
+  "flags": [
+   "evil",
+   "ranged"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "2d4"
+   ],
+   [
+    "HIT",
+    "2d4"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "curse:3d8",
+    "summon:undead:2",
+    "heal",
+    "scare"
+   ]
+  },
+  "drop": {
+   "chance": 0.6,
+   "gold": 0.5
+  },
+  "desc": "He still says the morning prayers. He has changed some of the words."
+ },
+ {
+  "id": "revenant",
+  "name": "revenant",
+  "glyph": "z",
+  "color": "red",
+  "level": 15,
+  "hp": "20d10",
+  "ac": 40,
+  "speed": 10,
+  "exp": 65,
+  "sleep": 10,
+  "kin": "dead",
+  "flags": [
+   "undead",
+   "evil",
+   "regen"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "2d6"
+   ],
+   [
+    "HIT",
+    "2d6"
+   ]
+  ],
+  "desc": "Something that died angry and decided it wasn't finished."
+ },
+ {
+  "id": "wraith",
+  "name": "dusk wraith",
+  "glyph": "W",
+  "color": "bright_black",
+  "level": 16,
+  "hp": "15d10",
+  "ac": 30,
+  "speed": 11,
+  "exp": 75,
+  "sleep": 10,
+  "kin": "dead",
+  "flags": [
+   "undead",
+   "evil",
+   "invisible"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "1d8",
+    "EXP"
+   ],
+   [
+    "HIT",
+    "1d10"
+   ]
+  ],
+  "spells": {
+   "freq": 8,
+   "list": [
+    "scare",
+    "darkness",
+    "bolt:cold:4d8"
+   ]
+  },
+  "drop": {
+   "chance": 0.5,
+   "gold": 0.5
+  },
+  "desc": "Only visible at the edge of sight, and only when you are afraid."
+ },
+ {
+  "id": "plague_zombie",
+  "name": "plague zombie",
+  "glyph": "z",
+  "color": "green",
+  "level": 17,
+  "hp": "25d10",
+  "ac": 25,
+  "speed": 9,
+  "exp": 55,
+  "sleep": 10,
+  "kin": "dead",
+  "flags": [
+   "undead",
+   "evil"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "1d10",
+    "POISON"
+   ],
+   [
+    "HIT",
+    "1d10",
+    "POISON"
+   ]
+  ],
+  "desc": "The first winter's dead, still wearing the first winter's sickness."
+ },
+ {
+  "id": "shade",
+  "name": "shade",
+  "glyph": "G",
+  "color": "bright_black",
+  "level": 18,
+  "hp": "12d10",
+  "ac": 30,
+  "speed": 11,
+  "exp": 80,
+  "sleep": 10,
+  "kin": "dead",
+  "flags": [
+   "undead",
+   "evil",
+   "pass_wall",
+   "invisible"
+  ],
+  "immune": [
+   "poison",
+   "cold",
+   "dark"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "2d6",
+    "EXP"
+   ]
+  ],
+  "spells": {
+   "freq": 6,
+   "list": [
+    "bolt:dark:5d8",
+    "blink"
+   ]
+  },
+  "drop": {
+   "chance": 0.4,
+   "gold": 0.3
+  },
+  "desc": "A shadow with nothing left to cast it."
+ },
+ {
+  "id": "entombed_noble",
+  "name": "entombed noble",
+  "glyph": "z",
+  "color": "bright_magenta",
+  "level": 19,
+  "hp": "30d10",
+  "ac": 45,
+  "speed": 10,
+  "exp": 95,
+  "sleep": 30,
+  "kin": "court",
+  "flags": [
+   "undead",
+   "evil"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "2d8"
+   ],
+   [
+    "HIT",
+    "2d8"
+   ]
+  ],
+  "spells": {
+   "freq": 6,
+   "list": [
+    "scare",
+    "curse:5d8"
+   ]
+  },
+  "drop": {
+   "chance": 0.8,
+   "count": 2,
+   "gold": 1.0
+  },
+  "desc": "Rings on every finger. Some of the fingers are not his."
+ },
+ {
+  "id": "sir_bertram",
+  "name": "Sir Bertram the Faithless",
+  "glyph": "K",
+  "color": "bright_white",
+  "level": 17,
+  "hp": "28d10",
+  "ac": 55,
+  "speed": 11,
+  "exp": 400,
+  "sleep": 10,
+  "appear": 0.2,
+  "kin": "court",
+  "flags": [
+   "undead",
+   "evil",
+   "unique"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "3d6"
+   ],
+   [
+    "HIT",
+    "3d6"
+   ],
+   [
+    "HIT",
+    "2d6",
+    "TERRIFY"
+   ]
+  ],
+  "spells": {
+   "freq": 5,
+   "list": [
+    "scare",
+    "summon:grave_hound:3"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 2,
+   "good": true,
+   "gold": 1.0
+  },
+  "desc": "He swore to defend the queen. He was at the gate when it closed, and on the wrong side of it by choice."
+ },
+ {
+  "id": "mother_ysmay",
+  "name": "Mother Ysmay, Keeper of Bones",
+  "glyph": "p",
+  "color": "bright_magenta",
+  "level": 19,
+  "hp": "24d10",
+  "ac": 35,
+  "speed": 11,
+  "exp": 450,
+  "sleep": 20,
+  "appear": 0.2,
+  "kin": "court",
+  "flags": [
+   "evil",
+   "unique",
+   "ranged"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "2d6"
+   ],
+   [
+    "TOUCH",
+    "1d8",
+    "EXP"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "summon:undead:3",
+    "curse:6d8",
+    "heal",
+    "blink",
+    "confuse"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 2,
+   "good": true,
+   "gold": 1.0
+  },
+  "desc": "The city's last priestess. She has been keeping the dead company, and keeping them busy."
+ },
+ {
+  "id": "mourning_queen",
+  "name": "the Mourning Queen",
+  "glyph": "V",
+  "color": "bright_magenta",
+  "level": 22,
+  "hp": "35d10",
+  "ac": 50,
+  "speed": 11,
+  "exp": 900,
+  "sleep": 0,
+  "flags": [
+   "undead",
+   "evil",
+   "unique",
+   "boss"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "3d8",
+    "EXP"
+   ],
+   [
+    "TOUCH",
+    "2d8",
+    "TERRIFY"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "scare",
+    "drain_mana",
+    "summon:undead:3",
+    "bolt:dark:6d8",
+    "heal"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 3,
+   "good": true,
+   "gold": 1.0,
+   "items": [
+    "book_of_names",
+    "veil_of_mourning"
+   ]
+  },
+  "on_death": {
+   "flag": "queen_dead",
+   "unlock_stairs": true,
+   "dialog": "queen_choice"
+  },
+  "desc": "Queen Isolde. She went down into the city to be with her people, and the city closed over her."
+ },
+ {
+  "id": "shrieker",
+  "name": "shrieker",
+  "glyph": ",",
+  "color": "bright_white",
+  "level": 21,
+  "hp": "2d10",
+  "ac": 5,
+  "speed": 10,
+  "exp": 10,
+  "sleep": 0,
+  "flags": [
+   "animal",
+   "never_move"
+  ],
+  "blows": [],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "shriek"
+   ]
+  },
+  "desc": "A pale mushroom that screams when warm things come near."
+ },
+ {
+  "id": "grave_mold",
+  "name": "grave mold",
+  "glyph": "m",
+  "color": "green",
+  "level": 21,
+  "hp": "25d8",
+  "ac": 20,
+  "speed": 10,
+  "exp": 60,
+  "sleep": 0,
+  "flags": [
+   "never_move"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "3d6",
+    "POISON"
+   ],
+   [
+    "TOUCH",
+    "3d6",
+    "POISON"
+   ]
+  ],
+  "desc": "It grows on what the river leaves behind."
+ },
+ {
+  "id": "cave_serpent",
+  "name": "cave serpent",
+  "glyph": "J",
+  "color": "green",
+  "level": 22,
+  "hp": "30d10",
+  "ac": 60,
+  "speed": 10,
+  "exp": 90,
+  "sleep": 60,
+  "flags": [
+   "animal"
+  ],
+  "blows": [
+   [
+    "CRUSH",
+    "2d8"
+   ],
+   [
+    "BITE",
+    "1d8",
+    "POISON"
+   ]
+  ],
+  "desc": "As thick as a man and as long as a hall."
+ },
+ {
+  "id": "cave_troll",
+  "name": "cave troll",
+  "glyph": "T",
+  "color": "green",
+  "level": 23,
+  "hp": "24d10",
+  "ac": 50,
+  "speed": 10,
+  "exp": 110,
+  "sleep": 50,
+  "kin": "troll",
+  "flags": [
+   "evil",
+   "regen",
+   "group"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "3d5"
+   ],
+   [
+    "HIT",
+    "3d5"
+   ],
+   [
+    "BITE",
+    "1d8"
+   ]
+  ],
+  "drop": {
+   "chance": 0.4,
+   "gold": 0.5
+  },
+  "desc": "Big, stupid, and very hard to kill."
+ },
+ {
+  "id": "blackwater_eel",
+  "name": "blackwater eel",
+  "glyph": "J",
+  "color": "blue",
+  "level": 24,
+  "hp": "18d10",
+  "ac": 40,
+  "speed": 13,
+  "exp": 85,
+  "sleep": 30,
+  "flags": [
+   "animal",
+   "group"
+  ],
+  "resist": [
+   "cold"
+  ],
+  "blows": [
+   [
+    "BITE",
+    "2d6"
+   ],
+   [
+    "BITE",
+    "2d6",
+    "ELEC"
+   ]
+  ],
+  "desc": "Blind, and does not need to see."
+ },
+ {
+  "id": "water_elemental",
+  "name": "water elemental",
+  "glyph": "E",
+  "color": "blue",
+  "level": 25,
+  "hp": "25d10",
+  "ac": 40,
+  "speed": 11,
+  "exp": 120,
+  "sleep": 50,
+  "erratic": 20,
+  "flags": [
+   "elemental"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "resist": [
+   "fire",
+   "cold",
+   "water"
+  ],
+  "blows": [
+   [
+    "CRUSH",
+    "1d10"
+   ],
+   [
+    "CRUSH",
+    "1d10"
+   ]
+  ],
+  "spells": {
+   "freq": 6,
+   "list": [
+    "bolt:water:5d8"
+   ]
+  },
+  "desc": "The lake, standing up."
+ },
+ {
+  "id": "stone_troll",
+  "name": "stone troll",
+  "glyph": "T",
+  "color": "bright_white",
+  "level": 26,
+  "hp": "30d10",
+  "ac": 60,
+  "speed": 10,
+  "exp": 140,
+  "sleep": 50,
+  "kin": "troll",
+  "flags": [
+   "evil",
+   "regen",
+   "hurt_light",
+   "group"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "1d10"
+   ],
+   [
+    "HIT",
+    "1d10"
+   ],
+   [
+    "BITE",
+    "3d4"
+   ]
+  ],
+  "drop": {
+   "chance": 0.5,
+   "gold": 0.6
+  },
+  "desc": "Sunlight would kill it. There is no sunlight here."
+ },
+ {
+  "id": "drowned_priest",
+  "name": "drowned priest",
+  "glyph": "p",
+  "color": "bright_blue",
+  "level": 27,
+  "hp": "25d10",
+  "ac": 40,
+  "speed": 10,
+  "exp": 150,
+  "sleep": 30,
+  "kin": "drowned",
+  "flags": [
+   "evil",
+   "ranged"
+  ],
+  "resist": [
+   "water",
+   "cold"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "2d8"
+   ],
+   [
+    "TOUCH",
+    "2d8",
+    "CONFUSE"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "bolt:water:6d8",
+    "confuse",
+    "summon:blackwater_eel:2",
+    "heal"
+   ]
+  },
+  "drop": {
+   "chance": 0.6,
+   "gold": 0.5
+  },
+  "desc": "A priest of the people before Eldrath. Their temples flooded. They did not leave."
+ },
+ {
+  "id": "basilisk",
+  "name": "basilisk",
+  "glyph": "R",
+  "color": "green",
+  "level": 28,
+  "hp": "35d10",
+  "ac": 60,
+  "speed": 11,
+  "exp": 180,
+  "sleep": 30,
+  "flags": [
+   "animal"
+  ],
+  "blows": [
+   [
+    "GAZE",
+    "0d0",
+    "PARALYZE"
+   ],
+   [
+    "BITE",
+    "2d12"
+   ],
+   [
+    "BITE",
+    "2d12"
+   ]
+  ],
+  "spells": {
+   "freq": 8,
+   "list": [
+    "paralyze"
+   ]
+  },
+  "desc": "Eight legs, and eyes you should not meet."
+ },
+ {
+  "id": "pale_gardener",
+  "name": "the Pale Gardener",
+  "glyph": ",",
+  "color": "bright_magenta",
+  "level": 27,
+  "hp": "35d10",
+  "ac": 30,
+  "speed": 10,
+  "exp": 900,
+  "sleep": 0,
+  "appear": 0.25,
+  "flags": [
+   "unique",
+   "evil",
+   "never_move"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "4d6",
+    "POISON"
+   ],
+   [
+    "TOUCH",
+    "4d6",
+    "CONFUSE"
+   ]
+  ],
+  "spells": {
+   "freq": 2,
+   "list": [
+    "summon:shrieker:3",
+    "summon:grave_mold:2",
+    "confuse",
+    "bolt:poison:8d8"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 3,
+   "good": true
+  },
+  "desc": "A garden that learned to tend itself, and then to tend other things."
+ },
+ {
+  "id": "grukk",
+  "name": "Grukk the Hollow-Eyed",
+  "glyph": "T",
+  "color": "bright_red",
+  "level": 29,
+  "hp": "45d10",
+  "ac": 70,
+  "speed": 11,
+  "exp": 1100,
+  "sleep": 30,
+  "appear": 0.2,
+  "kin": "troll",
+  "flags": [
+   "unique",
+   "evil",
+   "regen"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "3d10"
+   ],
+   [
+    "HIT",
+    "3d10"
+   ],
+   [
+    "BITE",
+    "4d6"
+   ]
+  ],
+  "spells": {
+   "freq": 6,
+   "list": [
+    "summon:kin:3"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 3,
+   "good": true,
+   "gold": 1.0
+  },
+  "desc": "A troll chieftain who carved out his own eyes so the dark would stop talking to him."
+ },
+ {
+  "id": "vareth",
+  "name": "Vareth, the Blind Leviathan",
+  "glyph": "J",
+  "color": "bright_blue",
+  "level": 32,
+  "hp": "50d12",
+  "ac": 70,
+  "speed": 11,
+  "exp": 2500,
+  "sleep": 0,
+  "flags": [
+   "animal",
+   "unique",
+   "boss"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "resist": [
+   "cold",
+   "water"
+  ],
+  "blows": [
+   [
+    "CRUSH",
+    "4d8"
+   ],
+   [
+    "BITE",
+    "3d10"
+   ],
+   [
+    "BITE",
+    "3d10"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "breath:water:250",
+    "breath:cold:200",
+    "summon:blackwater_eel:2"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 3,
+   "good": true,
+   "items": [
+    "drowned_tablet",
+    "vareths_tooth"
+   ]
+  },
+  "on_death": {
+   "flag": "vareth_dead",
+   "unlock_stairs": true,
+   "pager": {
+    "title": "Vareth",
+    "lines": [
+     "The leviathan settles into the black water and does not rise.",
+     "",
+     "In the hollow of its skull, where its eyes should be, someone long ago",
+     "set a tablet of green stone. It was not blind from birth.",
+     "It was blinded so that it would guard something it could never read."
+    ]
+   }
+  },
+  "desc": "Older than the kingdom, older than the lake. It was put here."
+ },
+ {
+  "id": "imp",
+  "name": "imp",
+  "glyph": "u",
+  "color": "red",
+  "level": 31,
+  "hp": "9d9",
+  "ac": 30,
+  "speed": 15,
+  "exp": 90,
+  "sleep": 20,
+  "kin": "demon",
+  "flags": [
+   "demon",
+   "evil",
+   "invisible",
+   "group"
+  ],
+  "immune": [
+   "fire",
+   "poison"
+  ],
+  "blows": [
+   [
+    "STING",
+    "3d4",
+    "POISON"
+   ]
+  ],
+  "spells": {
+   "freq": 5,
+   "list": [
+    "bolt:fire:6d8",
+    "blink"
+   ]
+  },
+  "desc": "Small, fast, and laughing at you."
+ },
+ {
+  "id": "corrupted_mage",
+  "name": "corrupted battlemage",
+  "glyph": "p",
+  "color": "red",
+  "level": 32,
+  "hp": "18d10",
+  "ac": 35,
+  "speed": 11,
+  "exp": 160,
+  "sleep": 20,
+  "kin": "citadel",
+  "flags": [
+   "evil",
+   "ranged"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "2d6"
+   ]
+  ],
+  "spells": {
+   "freq": 2,
+   "list": [
+    "bolt:fire:8d8",
+    "bolt:cold:8d8",
+    "blink",
+    "confuse"
+   ]
+  },
+  "drop": {
+   "chance": 0.7,
+   "gold": 0.5
+  },
+  "desc": "One of the citadel's war-mages. The war has not let him go."
+ },
+ {
+  "id": "ashen_legionnaire",
+  "name": "Ashen legionnaire",
+  "glyph": "p",
+  "color": "bright_black",
+  "level": 33,
+  "hp": "30d10",
+  "ac": 60,
+  "speed": 10,
+  "exp": 140,
+  "sleep": 20,
+  "kin": "legion",
+  "flags": [
+   "undead",
+   "legion",
+   "group"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "3d6"
+   ],
+   [
+    "HIT",
+    "3d6"
+   ]
+  ],
+  "drop": {
+   "chance": 0.4,
+   "gold": 0.4
+  },
+  "desc": "A soldier of the royal army, still fighting the war the king started."
+ },
+ {
+  "id": "drake",
+  "name": "fire drake",
+  "glyph": "d",
+  "color": "red",
+  "level": 33,
+  "hp": "28d10",
+  "ac": 60,
+  "speed": 11,
+  "exp": 200,
+  "sleep": 50,
+  "flags": [
+   "dragon",
+   "animal",
+   "evil"
+  ],
+  "immune": [
+   "fire"
+  ],
+  "blows": [
+   [
+    "CLAW",
+    "1d8"
+   ],
+   [
+    "CLAW",
+    "1d8"
+   ],
+   [
+    "BITE",
+    "2d8"
+   ]
+  ],
+  "spells": {
+   "freq": 6,
+   "list": [
+    "breath:fire:300"
+   ]
+  },
+  "drop": {
+   "chance": 0.8,
+   "count": 2,
+   "gold": 1.0
+  },
+  "desc": "Drakes come up from below to feed on the war."
+ },
+ {
+  "id": "death_knight",
+  "name": "death knight",
+  "glyph": "K",
+  "color": "magenta",
+  "level": 36,
+  "hp": "40d10",
+  "ac": 80,
+  "speed": 11,
+  "exp": 300,
+  "sleep": 20,
+  "kin": "citadel",
+  "flags": [
+   "undead",
+   "evil"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "4d5"
+   ],
+   [
+    "HIT",
+    "4d5"
+   ],
+   [
+    "HIT",
+    "4d5"
+   ]
+  ],
+  "spells": {
+   "freq": 5,
+   "list": [
+    "bolt:dark:8d8",
+    "scare",
+    "summon:undead:2"
+   ]
+  },
+  "drop": {
+   "chance": 0.8,
+   "count": 2,
+   "good": true,
+   "gold": 1.0
+  },
+  "desc": "Thorne's officers. They chose this."
+ },
+ {
+  "id": "hellwing",
+  "name": "hellwing",
+  "glyph": "U",
+  "color": "red",
+  "level": 36,
+  "hp": "30d10",
+  "ac": 50,
+  "speed": 11,
+  "exp": 250,
+  "sleep": 30,
+  "kin": "demon",
+  "flags": [
+   "demon",
+   "evil",
+   "group"
+  ],
+  "immune": [
+   "fire",
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "3d4"
+   ],
+   [
+    "HIT",
+    "3d4"
+   ],
+   [
+    "BITE",
+    "3d6"
+   ]
+  ],
+  "desc": "Something from beneath with too many wings."
+ },
+ {
+  "id": "hellhound",
+  "name": "hellhound",
+  "glyph": "C",
+  "color": "bright_red",
+  "level": 38,
+  "hp": "35d10",
+  "ac": 60,
+  "speed": 15,
+  "exp": 300,
+  "sleep": 30,
+  "flags": [
+   "animal",
+   "demon",
+   "group"
+  ],
+  "immune": [
+   "fire"
+  ],
+  "blows": [
+   [
+    "BITE",
+    "3d12",
+    "FIRE"
+   ]
+  ],
+  "spells": {
+   "freq": 5,
+   "list": [
+    "breath:fire:200"
+   ]
+  },
+  "desc": "Fire with teeth."
+ },
+ {
+  "id": "legion_captain",
+  "name": "Captain Hollis of the Ashen Legion",
+  "glyph": "K",
+  "color": "bright_white",
+  "level": 38,
+  "hp": "50d10",
+  "ac": 80,
+  "speed": 11,
+  "exp": 800,
+  "sleep": 0,
+  "flags": [
+   "undead",
+   "legion",
+   "neutral",
+   "unique"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "4d6"
+   ],
+   [
+    "HIT",
+    "4d6"
+   ]
+  ],
+  "dialog": "legion_parley",
+  "dialog_done": "legion_met",
+  "drop": {
+   "chance": 1.0,
+   "count": 2,
+   "good": true
+  },
+  "desc": "He has been fighting things out of the dark for three hundred years and has not lost a step."
+ },
+ {
+  "id": "ysolde",
+  "name": "Ysolde the Ember Witch",
+  "glyph": "p",
+  "color": "bright_red",
+  "level": 35,
+  "hp": "35d10",
+  "ac": 45,
+  "speed": 12,
+  "exp": 1500,
+  "sleep": 20,
+  "appear": 0.2,
+  "kin": "citadel",
+  "flags": [
+   "evil",
+   "unique",
+   "ranged"
+  ],
+  "immune": [
+   "fire"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "3d6",
+    "FIRE"
+   ]
+  ],
+  "spells": {
+   "freq": 2,
+   "list": [
+    "bolt:fire:10d8",
+    "ball:fire:8d8",
+    "blink",
+    "summon:imp:3"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 3,
+   "good": true,
+   "gold": 1.0
+  },
+  "desc": "She burned the citadel's archive to keep its secrets. Then she stayed to keep burning."
+ },
+ {
+  "id": "morhaun",
+  "name": "Morhaun, Drake-Father",
+  "glyph": "d",
+  "color": "bright_red",
+  "level": 39,
+  "hp": "50d10",
+  "ac": 80,
+  "speed": 12,
+  "exp": 2000,
+  "sleep": 40,
+  "appear": 0.2,
+  "flags": [
+   "dragon",
+   "evil",
+   "unique"
+  ],
+  "immune": [
+   "fire"
+  ],
+  "blows": [
+   [
+    "CLAW",
+    "3d8"
+   ],
+   [
+    "CLAW",
+    "3d8"
+   ],
+   [
+    "BITE",
+    "4d10"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "breath:fire:450",
+    "summon:drake:2",
+    "scare"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 4,
+   "good": true,
+   "gold": 1.0
+  },
+  "desc": "The drakes are his brood. He is very old, and very hungry."
+ },
+ {
+  "id": "marshal_thorne",
+  "name": "Marshal Thorne, the Betrayer",
+  "glyph": "K",
+  "color": "bright_red",
+  "level": 42,
+  "hp": "45d15",
+  "ac": 90,
+  "speed": 12,
+  "exp": 5000,
+  "sleep": 0,
+  "kin": "citadel",
+  "flags": [
+   "undead",
+   "evil",
+   "unique",
+   "boss"
+  ],
+  "resist": [
+   "cold",
+   "dark",
+   "fire"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "6d6"
+   ],
+   [
+    "HIT",
+    "6d6"
+   ],
+   [
+    "HIT",
+    "4d6",
+    "TERRIFY"
+   ]
+  ],
+  "spells": {
+   "freq": 5,
+   "list": [
+    "scare",
+    "summon:death_knight:2",
+    "bolt:dark:10d8",
+    "tele_to"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 3,
+   "good": true,
+   "gold": 1.0,
+   "items": [
+    "broken_blade",
+    "betrayers_gauntlets"
+   ]
+  },
+  "on_death": {
+   "flag": "thorne_dead",
+   "unlock_stairs": true,
+   "dialog": "thorne_death"
+  },
+  "desc": "The king's marshal, who led the rebellion against him, and then opened the gate to what lay beneath."
+ },
+ {
+  "id": "undying_prisoner",
+  "name": "undying prisoner",
+  "glyph": "p",
+  "color": "bright_black",
+  "level": 41,
+  "hp": "10d10",
+  "ac": 10,
+  "speed": 10,
+  "exp": 20,
+  "sleep": 0,
+  "flags": [
+   "neutral",
+   "never_move"
+  ],
+  "plea": [
+   "Please... end it.",
+   "How long? How long has it been?",
+   "Do not wake the Warden.",
+   "I was a baker. I think I was a baker.",
+   "Is it still winter up there?"
+  ],
+  "on_death": {
+   "corruption": -0.5,
+   "message": "The prisoner sighs, and is still. It was a mercy."
+  },
+  "desc": "Chained, starved and unable to die."
+ },
+ {
+  "id": "spectral_jailer",
+  "name": "spectral jailer",
+  "glyph": "G",
+  "color": "cyan",
+  "level": 42,
+  "hp": "30d10",
+  "ac": 50,
+  "speed": 11,
+  "exp": 350,
+  "sleep": 10,
+  "kin": "prison",
+  "flags": [
+   "undead",
+   "evil",
+   "pass_wall"
+  ],
+  "immune": [
+   "poison",
+   "cold"
+  ],
+  "resist": [
+   "dark"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "3d8",
+    "PARALYZE"
+   ],
+   [
+    "TOUCH",
+    "3d8"
+   ]
+  ],
+  "spells": {
+   "freq": 5,
+   "list": [
+    "tele_to",
+    "scare",
+    "bolt:dark:10d8"
+   ]
+  },
+  "drop": {
+   "chance": 0.5,
+   "gold": 0.5
+  },
+  "desc": "It carries keys to doors that no longer exist."
+ },
+ {
+  "id": "torturer",
+  "name": "torturer of the deep cells",
+  "glyph": "p",
+  "color": "red",
+  "level": 43,
+  "hp": "35d10",
+  "ac": 50,
+  "speed": 10,
+  "exp": 350,
+  "sleep": 30,
+  "kin": "prison",
+  "flags": [
+   "evil"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "4d8"
+   ],
+   [
+    "HIT",
+    "4d8"
+   ],
+   [
+    "TOUCH",
+    "0d0",
+    "TERRIFY"
+   ]
+  ],
+  "drop": {
+   "chance": 0.6,
+   "count": 2,
+   "gold": 0.8
+  },
+  "desc": "Alive, which is worse."
+ },
+ {
+  "id": "flesh_construct",
+  "name": "flesh construct",
+  "glyph": "g",
+  "color": "bright_red",
+  "level": 44,
+  "hp": "50d10",
+  "ac": 70,
+  "speed": 9,
+  "exp": 400,
+  "sleep": 10,
+  "flags": [
+   "construct",
+   "evil"
+  ],
+  "immune": [
+   "poison",
+   "dark"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "5d8"
+   ],
+   [
+    "HIT",
+    "5d8"
+   ]
+  ],
+  "desc": "Prisoners who died, sewn back together into something that could not."
+ },
+ {
+  "id": "nightmare",
+  "name": "nightmare",
+  "glyph": "N",
+  "color": "bright_magenta",
+  "level": 45,
+  "hp": "35d10",
+  "ac": 50,
+  "speed": 13,
+  "exp": 450,
+  "sleep": 20,
+  "flags": [
+   "evil",
+   "invisible"
+  ],
+  "resist": [
+   "dark"
+  ],
+  "blows": [
+   [
+    "BITE",
+    "4d6",
+    "CONFUSE"
+   ],
+   [
+    "BITE",
+    "4d6"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "confuse",
+    "scare"
+   ]
+  },
+  "desc": "It is what the prisoners dream. It has been fed for centuries."
+ },
+ {
+  "id": "lich",
+  "name": "lich",
+  "glyph": "L",
+  "color": "magenta",
+  "level": 47,
+  "hp": "35d10",
+  "ac": 60,
+  "speed": 11,
+  "exp": 800,
+  "sleep": 30,
+  "kin": "prison",
+  "flags": [
+   "undead",
+   "evil",
+   "ranged"
+  ],
+  "immune": [
+   "poison",
+   "cold"
+  ],
+  "resist": [
+   "dark"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "2d10",
+    "EXP"
+   ],
+   [
+    "TOUCH",
+    "2d10",
+    "DRAIN_MANA"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "bolt:cold:10d10",
+    "drain_mana",
+    "paralyze",
+    "blink",
+    "scare",
+    "curse:10d10",
+    "summon:undead:2"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 2,
+   "good": true
+  },
+  "desc": "A scholar who found a way to keep studying."
+ },
+ {
+  "id": "thousandth_prisoner",
+  "name": "the Thousandth Prisoner",
+  "glyph": "p",
+  "color": "bright_white",
+  "level": 46,
+  "hp": "40d10",
+  "ac": 60,
+  "speed": 12,
+  "exp": 3000,
+  "sleep": 10,
+  "appear": 0.25,
+  "flags": [
+   "evil",
+   "unique"
+  ],
+  "resist": [
+   "dark",
+   "cold"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "5d8"
+   ],
+   [
+    "HIT",
+    "5d8"
+   ],
+   [
+    "BITE",
+    "4d8",
+    "EXP"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "scare",
+    "confuse",
+    "summon:undying_prisoner:3"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 4,
+   "good": true
+  },
+  "desc": "He broke his chains. It took four hundred years and most of his mind."
+ },
+ {
+  "id": "eternal_warden",
+  "name": "the Eternal Warden",
+  "glyph": "G",
+  "color": "bright_white",
+  "level": 52,
+  "hp": "50d15",
+  "ac": 90,
+  "speed": 12,
+  "exp": 8000,
+  "sleep": 0,
+  "kin": "prison",
+  "flags": [
+   "undead",
+   "evil",
+   "unique",
+   "boss"
+  ],
+  "immune": [
+   "poison",
+   "cold"
+  ],
+  "resist": [
+   "dark",
+   "fire"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "6d8",
+    "PARALYZE"
+   ],
+   [
+    "HIT",
+    "5d8"
+   ],
+   [
+    "HIT",
+    "5d8"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "tele_to",
+    "paralyze",
+    "summon:spectral_jailer:2",
+    "bolt:dark:12d10",
+    "scare"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 4,
+   "good": true,
+   "items": [
+    "helm_eternal_warden"
+   ]
+  },
+  "on_death": {
+   "flag": "warden_dead",
+   "unlock_stairs": true,
+   "spawn_npc": "corvin_hale",
+   "pager": {
+    "title": "The Eternal Warden",
+    "lines": [
+     "The Warden's chains fall slack all through the prison.",
+     "Somewhere close by, a man starts to laugh, weakly, and then to cough."
+    ]
+   }
+  },
+  "desc": "The prison's keeper. It was a man once, given the job of making sure no one ever left."
+ },
+ {
+  "id": "corvin_hale",
+  "name": "Corvin Hale, the lost scholar",
+  "glyph": "@",
+  "color": "cyan",
+  "level": 1,
+  "hp": "5d5",
+  "ac": 1,
+  "speed": 10,
+  "exp": 0,
+  "sleep": 0,
+  "flags": [
+   "neutral",
+   "never_move"
+  ],
+  "dialog": "scholar_rescue",
+  "dialog_done": "scholar_resolved",
+  "no_summon": true,
+  "desc": "The scholar who sent you the letter. Thin as a rail and chained to the wall."
+ },
+ {
+  "id": "gibbering_mass",
+  "name": "gibbering mass",
+  "glyph": "j",
+  "color": "bright_magenta",
+  "level": 51,
+  "hp": "40d10",
+  "ac": 30,
+  "speed": 8,
+  "exp": 400,
+  "sleep": 10,
+  "flags": [
+   "evil"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "BITE",
+    "3d8",
+    "CONFUSE"
+   ],
+   [
+    "BITE",
+    "3d8",
+    "CONFUSE"
+   ],
+   [
+    "BITE",
+    "3d8"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "confuse"
+   ]
+  },
+  "desc": "Mouths. Only mouths."
+ },
+ {
+  "id": "white_wyrm",
+  "name": "great white wyrm",
+  "glyph": "d",
+  "color": "bright_white",
+  "level": 53,
+  "hp": "50d10",
+  "ac": 80,
+  "speed": 11,
+  "exp": 900,
+  "sleep": 70,
+  "flags": [
+   "dragon",
+   "evil"
+  ],
+  "immune": [
+   "cold"
+  ],
+  "blows": [
+   [
+    "CLAW",
+    "3d8"
+   ],
+   [
+    "CLAW",
+    "3d8"
+   ],
+   [
+    "BITE",
+    "4d10"
+   ]
+  ],
+  "spells": {
+   "freq": 5,
+   "list": [
+    "breath:cold:450",
+    "scare"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 3,
+   "good": true,
+   "gold": 1.0
+  },
+  "desc": "From the ice beneath the roots of the mountain."
+ },
+ {
+  "id": "void_vortex",
+  "name": "void vortex",
+  "glyph": "v",
+  "color": "bright_magenta",
+  "level": 53,
+  "hp": "30d10",
+  "ac": 40,
+  "speed": 15,
+  "exp": 500,
+  "sleep": 0,
+  "erratic": 50,
+  "flags": [
+   "elemental"
+  ],
+  "immune": [
+   "poison",
+   "dark"
+  ],
+  "blows": [
+   [
+    "ENGULF",
+    "5d8",
+    "CORRUPT"
+   ]
+  ],
+  "spells": {
+   "freq": 6,
+   "list": [
+    "breath:void:300"
+   ]
+  },
+  "desc": "A hole in the world, spinning."
+ },
+ {
+  "id": "deep_eye",
+  "name": "eye of the deep",
+  "glyph": "e",
+  "color": "bright_green",
+  "level": 54,
+  "hp": "25d10",
+  "ac": 40,
+  "speed": 10,
+  "exp": 600,
+  "sleep": 10,
+  "flags": [
+   "evil",
+   "never_move"
+  ],
+  "blows": [
+   [
+    "GAZE",
+    "4d6",
+    "PARALYZE"
+   ]
+  ],
+  "spells": {
+   "freq": 2,
+   "list": [
+    "paralyze",
+    "drain_mana",
+    "bolt:void:10d10"
+   ]
+  },
+  "desc": "It has been watching the passage for a very long time."
+ },
+ {
+  "id": "star_spawn",
+  "name": "star-spawned horror",
+  "glyph": "X",
+  "color": "magenta",
+  "level": 56,
+  "hp": "50d10",
+  "ac": 60,
+  "speed": 12,
+  "exp": 900,
+  "sleep": 30,
+  "flags": [
+   "evil",
+   "pass_wall"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "resist": [
+   "dark",
+   "cold"
+  ],
+  "blows": [
+   [
+    "CLAW",
+    "6d6",
+    "CORRUPT"
+   ],
+   [
+    "CLAW",
+    "6d6",
+    "CORRUPT"
+   ]
+  ],
+  "desc": "It came through the passage. It is the first of many."
+ },
+ {
+  "id": "ancient_dragon",
+  "name": "ancient red dragon",
+  "glyph": "D",
+  "color": "red",
+  "level": 58,
+  "hp": "80d10",
+  "ac": 100,
+  "speed": 12,
+  "exp": 2500,
+  "sleep": 80,
+  "flags": [
+   "dragon",
+   "evil"
+  ],
+  "immune": [
+   "fire"
+  ],
+  "blows": [
+   [
+    "CLAW",
+    "3d10"
+   ],
+   [
+    "CLAW",
+    "3d10"
+   ],
+   [
+    "BITE",
+    "5d10"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "breath:fire:500",
+    "scare",
+    "confuse"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 4,
+   "good": true,
+   "gold": 1.0
+  },
+  "desc": "It slept under the mountain before there were people to tell stories about it."
+ },
+ {
+  "id": "fallen_seraph",
+  "name": "fallen seraph",
+  "glyph": "A",
+  "color": "bright_yellow",
+  "level": 59,
+  "hp": "60d10",
+  "ac": 90,
+  "speed": 13,
+  "exp": 2000,
+  "sleep": 30,
+  "flags": [
+   "evil"
+  ],
+  "resist": [
+   "fire",
+   "cold",
+   "dark"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "6d8"
+   ],
+   [
+    "HIT",
+    "6d8"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "bolt:dark:15d10",
+    "blink",
+    "heal",
+    "scare"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 3,
+   "good": true
+  },
+  "desc": "Something that was sent to guard the binding, long ago, and decided to open it instead."
+ },
+ {
+  "id": "morrow",
+  "name": "Morrow, Who Fell from Heaven",
+  "glyph": "A",
+  "color": "bright_white",
+  "level": 58,
+  "hp": "70d10",
+  "ac": 100,
+  "speed": 13,
+  "exp": 6000,
+  "sleep": 20,
+  "appear": 0.2,
+  "flags": [
+   "evil",
+   "unique"
+  ],
+  "resist": [
+   "fire",
+   "cold",
+   "dark",
+   "elec"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "7d8"
+   ],
+   [
+    "HIT",
+    "7d8"
+   ],
+   [
+    "TOUCH",
+    "0d0",
+    "TERRIFY"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "bolt:dark:18d10",
+    "heal",
+    "summon:fallen_seraph:2",
+    "tele_to"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 4,
+   "good": true
+  },
+  "desc": "The first of the guardians to fall. He remembers the sky."
+ },
+ {
+  "id": "ithrak",
+  "name": "Ithrak the Starving Void",
+  "glyph": "v",
+  "color": "bright_magenta",
+  "level": 60,
+  "hp": "60d10",
+  "ac": 60,
+  "speed": 16,
+  "exp": 7000,
+  "sleep": 0,
+  "appear": 0.2,
+  "erratic": 30,
+  "flags": [
+   "evil",
+   "unique"
+  ],
+  "immune": [
+   "poison",
+   "dark"
+  ],
+  "blows": [
+   [
+    "ENGULF",
+    "8d8",
+    "CORRUPT"
+   ],
+   [
+    "ENGULF",
+    "8d8"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "breath:void:500",
+    "summon:void_vortex:3"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 4,
+   "good": true
+  },
+  "desc": "A piece of the Hollow that came through early and got lost."
+ },
+ {
+  "id": "nameless_herald",
+  "name": "the Nameless Herald",
+  "glyph": "A",
+  "color": "bright_magenta",
+  "level": 63,
+  "hp": "60d15",
+  "ac": 100,
+  "speed": 13,
+  "exp": 15000,
+  "sleep": 0,
+  "flags": [
+   "evil",
+   "unique",
+   "boss"
+  ],
+  "immune": [
+   "poison",
+   "dark"
+  ],
+  "resist": [
+   "fire",
+   "cold",
+   "elec"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "8d8",
+    "CORRUPT"
+   ],
+   [
+    "HIT",
+    "6d8"
+   ],
+   [
+    "HIT",
+    "6d8"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "breath:void:400",
+    "corrupt:2",
+    "summon:void_vortex:2",
+    "tele_to",
+    "confuse",
+    "bolt:void:15d10"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 4,
+   "good": true,
+   "items": [
+    "codex_unbinding",
+    "heralds_mantle"
+   ]
+  },
+  "on_death": {
+   "flag": "herald_dead",
+   "unlock_stairs": true,
+   "dialog": "herald_death"
+  },
+  "desc": "It came to announce the arrival of the Hollow. It has been announcing it for three hundred years."
+ },
+ {
+  "id": "memory_shade",
+  "name": "memory of the court",
+  "glyph": "G",
+  "color": "bright_cyan",
+  "level": 61,
+  "hp": "30d10",
+  "ac": 60,
+  "speed": 12,
+  "exp": 900,
+  "sleep": 10,
+  "kin": "court",
+  "flags": [
+   "undead",
+   "evil",
+   "pass_wall",
+   "invisible"
+  ],
+  "immune": [
+   "poison",
+   "cold"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "6d6",
+    "CONFUSE"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "confuse",
+    "blink"
+   ]
+  },
+  "desc": "A dancer at a feast three hundred years ago, still dancing."
+ },
+ {
+  "id": "hollow_courtier",
+  "name": "hollow courtier",
+  "glyph": "p",
+  "color": "bright_magenta",
+  "level": 62,
+  "hp": "40d10",
+  "ac": 70,
+  "speed": 12,
+  "exp": 1100,
+  "sleep": 20,
+  "kin": "court",
+  "flags": [
+   "undead",
+   "evil",
+   "ranged"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "resist": [
+   "dark",
+   "cold"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "5d8"
+   ],
+   [
+    "TOUCH",
+    "3d8",
+    "EXP"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "curse:12d10",
+    "corrupt:1",
+    "summon:kin:2",
+    "blink"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 2,
+   "good": true,
+   "gold": 1.0
+  },
+  "desc": "Lords and ladies of the last court, hollow behind the eyes."
+ },
+ {
+  "id": "royal_guard",
+  "name": "revenant of the royal guard",
+  "glyph": "K",
+  "color": "yellow",
+  "level": 63,
+  "hp": "50d10",
+  "ac": 100,
+  "speed": 12,
+  "exp": 1200,
+  "sleep": 20,
+  "kin": "court",
+  "flags": [
+   "undead",
+   "evil",
+   "group"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "resist": [
+   "cold",
+   "dark"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "6d6"
+   ],
+   [
+    "HIT",
+    "6d6"
+   ],
+   [
+    "HIT",
+    "6d6"
+   ]
+  ],
+  "drop": {
+   "chance": 0.6,
+   "good": true
+  },
+  "desc": "The king's own guard. Loyal past death, past reason."
+ },
+ {
+  "id": "kings_hound",
+  "name": "hound of the Hollow King",
+  "glyph": "C",
+  "color": "bright_red",
+  "level": 64,
+  "hp": "40d10",
+  "ac": 70,
+  "speed": 15,
+  "exp": 1000,
+  "sleep": 20,
+  "flags": [
+   "undead",
+   "animal",
+   "group"
+  ],
+  "immune": [
+   "poison",
+   "dark"
+  ],
+  "blows": [
+   [
+    "BITE",
+    "5d8"
+   ],
+   [
+    "BITE",
+    "5d8"
+   ]
+  ],
+  "spells": {
+   "freq": 5,
+   "list": [
+    "breath:dark:300"
+   ]
+  },
+  "desc": "The king hunted with these when he was alive. He still does."
+ },
+ {
+  "id": "dread",
+  "name": "dread",
+  "glyph": "G",
+  "color": "magenta",
+  "level": 65,
+  "hp": "40d10",
+  "ac": 70,
+  "speed": 13,
+  "exp": 1300,
+  "sleep": 10,
+  "kin": "court",
+  "flags": [
+   "undead",
+   "evil",
+   "pass_wall",
+   "invisible",
+   "group"
+  ],
+  "immune": [
+   "poison",
+   "cold",
+   "dark"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "6d6",
+    "EXP"
+   ],
+   [
+    "HIT",
+    "5d6"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "bolt:dark:15d10",
+    "blink",
+    "scare"
+   ]
+  },
+  "desc": "Fear given a shape and a job."
+ },
+ {
+  "id": "crown_horror",
+  "name": "crown-touched horror",
+  "glyph": "U",
+  "color": "bright_magenta",
+  "level": 66,
+  "hp": "70d10",
+  "ac": 90,
+  "speed": 12,
+  "exp": 2500,
+  "sleep": 30,
+  "flags": [
+   "demon",
+   "evil"
+  ],
+  "immune": [
+   "fire",
+   "poison",
+   "dark"
+  ],
+  "blows": [
+   [
+    "CLAW",
+    "7d8",
+    "CORRUPT"
+   ],
+   [
+    "CLAW",
+    "7d8",
+    "CORRUPT"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "breath:void:500",
+    "scare"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 3,
+   "good": true
+  },
+  "desc": "The crown's black metal is growing in it like a second skeleton."
+ },
+ {
+  "id": "abyssal_fragment",
+  "name": "abyssal fragment",
+  "glyph": "v",
+  "color": "magenta",
+  "level": 68,
+  "hp": "50d10",
+  "ac": 60,
+  "speed": 15,
+  "exp": 2000,
+  "sleep": 0,
+  "erratic": 30,
+  "flags": [
+   "evil"
+  ],
+  "immune": [
+   "poison",
+   "dark"
+  ],
+  "blows": [
+   [
+    "ENGULF",
+    "8d8",
+    "CORRUPT"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "breath:void:400"
+   ]
+  },
+  "desc": "A splinter of the Hollow, testing the edges of the world."
+ },
+ {
+  "id": "void_wyrm",
+  "name": "wyrm of the Hollow",
+  "glyph": "D",
+  "color": "bright_magenta",
+  "level": 69,
+  "hp": "100d10",
+  "ac": 120,
+  "speed": 13,
+  "exp": 6000,
+  "sleep": 60,
+  "flags": [
+   "dragon",
+   "evil"
+  ],
+  "immune": [
+   "poison",
+   "dark"
+  ],
+  "resist": [
+   "fire",
+   "cold"
+  ],
+  "blows": [
+   [
+    "CLAW",
+    "5d10"
+   ],
+   [
+    "CLAW",
+    "5d10"
+   ],
+   [
+    "BITE",
+    "8d10",
+    "CORRUPT"
+   ]
+  ],
+  "spells": {
+   "freq": 4,
+   "list": [
+    "breath:void:700",
+    "scare",
+    "confuse"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 5,
+   "good": true,
+   "gold": 1.0
+  },
+  "desc": "A dragon that ate too close to the passage."
+ },
+ {
+  "id": "lady_seraphine",
+  "name": "Lady Seraphine, the Queen's Daughter",
+  "glyph": "p",
+  "color": "bright_white",
+  "level": 67,
+  "hp": "60d10",
+  "ac": 80,
+  "speed": 13,
+  "exp": 8000,
+  "sleep": 20,
+  "appear": 0.25,
+  "kin": "court",
+  "flags": [
+   "undead",
+   "evil",
+   "unique"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "resist": [
+   "dark",
+   "cold"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "6d8"
+   ],
+   [
+    "HIT",
+    "6d8"
+   ],
+   [
+    "TOUCH",
+    "4d8",
+    "EXP"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "bolt:dark:15d10",
+    "blink",
+    "heal",
+    "summon:memory_shade:3"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 4,
+   "good": true,
+   "items": [
+    "pale_ladys_dirk"
+   ]
+  },
+  "desc": "She stayed with her father when her mother went down into the city. She has regretted it for three centuries."
+ },
+ {
+  "id": "ilvane",
+  "name": "Grandmaster Ilvane, Royal Scholar",
+  "glyph": "L",
+  "color": "bright_red",
+  "level": 68,
+  "hp": "55d10",
+  "ac": 80,
+  "speed": 13,
+  "exp": 9000,
+  "sleep": 20,
+  "appear": 0.25,
+  "flags": [
+   "undead",
+   "evil",
+   "unique",
+   "ranged"
+  ],
+  "immune": [
+   "poison",
+   "cold"
+  ],
+  "resist": [
+   "dark",
+   "fire"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "5d10",
+    "EXP"
+   ],
+   [
+    "TOUCH",
+    "5d10",
+    "DRAIN_MANA"
+   ]
+  ],
+  "spells": {
+   "freq": 2,
+   "list": [
+    "bolt:void:18d10",
+    "ball:fire:15d10",
+    "paralyze",
+    "blink",
+    "summon:lich:2",
+    "drain_mana"
+   ]
+  },
+  "drop": {
+   "chance": 1.0,
+   "count": 4,
+   "good": true,
+   "items": [
+    "ring_pale_court"
+   ]
+  },
+  "desc": "He made the crown. He has had three hundred years to understand what he did, and he is proud of it."
+ },
+ {
+  "id": "aldren_king",
+  "name": "King Aldren, the Hollow King",
+  "glyph": "K",
+  "color": "bright_yellow",
+  "level": 72,
+  "hp": "60d20",
+  "ac": 120,
+  "speed": 13,
+  "exp": 20000,
+  "sleep": 0,
+  "kin": "court",
+  "flags": [
+   "undead",
+   "evil",
+   "unique",
+   "boss"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "resist": [
+   "cold",
+   "dark",
+   "fire"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "10d8"
+   ],
+   [
+    "HIT",
+    "10d8"
+   ],
+   [
+    "HIT",
+    "8d8",
+    "TERRIFY"
+   ]
+  ],
+  "spells": {
+   "freq": 5,
+   "list": [
+    "scare",
+    "summon:royal_guard:2",
+    "tele_to",
+    "bolt:dark:15d10"
+   ]
+  },
+  "on_death": {
+   "next_phase": "the_crown",
+   "phase_title": "The Crown",
+   "phase_text": [
+    "The king falls to one knee, and does not fall further.",
+    "",
+    "His head comes up. The eyes are wrong now; there is nothing",
+    "behind them at all. The black crown pulses once, like a heart.",
+    "",
+    "The body stands. The crown is wearing the king."
+   ]
+  },
+  "desc": "The king who was afraid to die. He is not afraid any more. He is not anything any more."
+ },
+ {
+  "id": "the_crown",
+  "name": "the Crown",
+  "glyph": "W",
+  "color": "bright_magenta",
+  "level": 74,
+  "hp": "50d20",
+  "ac": 100,
+  "speed": 13,
+  "exp": 20000,
+  "sleep": 0,
+  "needs_blade": true,
+  "flags": [
+   "undead",
+   "evil",
+   "unique",
+   "boss"
+  ],
+  "immune": [
+   "poison",
+   "dark"
+  ],
+  "resist": [
+   "cold",
+   "fire"
+  ],
+  "blows": [
+   [
+    "TOUCH",
+    "10d10",
+    "CORRUPT"
+   ],
+   [
+    "TOUCH",
+    "10d10"
+   ]
+  ],
+  "spells": {
+   "freq": 3,
+   "list": [
+    "bolt:void:18d10",
+    "corrupt:1.5",
+    "drain_mana",
+    "paralyze",
+    "summon:undead:3",
+    "heal"
+   ]
+  },
+  "on_death": {
+   "next_phase": "the_hollow",
+   "phase_title": "The Hollow",
+   "phase_text": [
+    "The crown splits along a seam no one ever saw.",
+    "",
+    "The king's body folds, empty at last, and the floor of the throne room",
+    "opens like an eye. There is no bottom to it.",
+    "",
+    "Something comes up out of the dark. It is not shaped like anything.",
+    "It is shaped like a door, and the door is opening."
+   ]
+  },
+  "desc": "The black crown, using what is left of Aldren. Without the Blade of Severance you cannot cut it free of him."
+ },
+ {
+  "id": "the_hollow",
+  "name": "the Hollow",
+  "glyph": "X",
+  "color": "bright_white",
+  "level": 76,
+  "hp": "80d20",
+  "ac": 110,
+  "speed": 14,
+  "exp": 30000,
+  "sleep": 0,
+  "flags": [
+   "evil",
+   "unique",
+   "boss",
+   "never_move"
+  ],
+  "immune": [
+   "poison",
+   "dark",
+   "cold"
+  ],
+  "blows": [
+   [
+    "ENGULF",
+    "12d10",
+    "CORRUPT"
+   ],
+   [
+    "ENGULF",
+    "10d10"
+   ]
+  ],
+  "spells": {
+   "freq": 2,
+   "list": [
+    "breath:void:600",
+    "corrupt:1.5",
+    "summon:abyssal_fragment:2",
+    "ball:dark:20d10",
+    "tele_to"
+   ]
+  },
+  "on_death": {
+   "ending": true
+  },
+  "desc": "What lies beneath the world. A hunger shaped like a door."
+ },
+ {
+  "id": "hollowed_villager",
+  "name": "hollowed villager",
+  "glyph": "p",
+  "color": "bright_black",
+  "level": 30,
+  "hp": "15d10",
+  "ac": 30,
+  "speed": 10,
+  "exp": 40,
+  "sleep": 0,
+  "no_summon": true,
+  "flags": [
+   "undead",
+   "evil"
+  ],
+  "immune": [
+   "poison"
+  ],
+  "blows": [
+   [
+    "HIT",
+    "2d6"
+   ],
+   [
+    "HIT",
+    "2d6"
+   ]
+  ],
+  "desc": "You knew this one. You bought bread from her."
+ }
+]

@@ -1,0 +1,66 @@
+{
+  "stages": [
+    {"min": 0, "num": 0, "name": "Untouched", "magic_damage": 1.0,
+     "effects": []},
+    {"min": 10, "num": 1, "name": "Stage I - The Stirring", "magic_damage": 1.05, "vision_chance": 0.0,
+     "effects": ["+ Slightly increased magical damage"],
+     "enter_text": ["Sometimes, at the edge of hearing, there is a bell.", "", "+ Your spells bite a little harder.", "", "It is nothing. Probably nothing."]},
+    {"min": 25, "num": 2, "name": "Stage II - The Whispering", "magic_damage": 1.15, "sense_spirits": 10, "dark_vuln": 1.25, "vision_chance": 0.003,
+     "effects": ["+ Increased magical damage", "+ Ability to sense nearby spirits", "- Reduced resistance to dark magic", "- Occasional disturbing visions"],
+     "enter_text": ["The bell is clearer now, and there are voices under it.", "", "+ Increased magical damage", "+ Ability to sense nearby spirits", "- Reduced resistance to dark magic", "- Occasional disturbing visions", "", "Sister Elara in Ashwick can still draw this out of you."]},
+    {"min": 50, "num": 3, "name": "Stage III - The Hunger", "magic_damage": 1.3, "sense_spirits": 16, "dark_vuln": 1.5, "vision_chance": 0.006, "leech": 0.1, "price_mult": 1.25, "undead_kinship": 0.35,
+     "effects": ["+ Greatly increased magical damage", "+ Your blows drink life", "+ Lesser dead sometimes mistake you for one of their own", "- Dark magic wounds you badly", "- Frequent visions", "- Merchants charge you more; Elara will not heal you"],
+     "enter_text": ["You are hungry all the time now, and food does not help.", "", "+ Greatly increased magical damage", "+ Your blows drink the life of what you strike", "+ The lesser dead sometimes think you are one of them", "- Dark magic wounds you badly", "- Frequent visions", "- Ashwick is afraid of you. Elara will not heal you.", "", "The Dawn will not come for one like this. Not unless you turn back."]},
+    {"min": 75, "num": 4, "name": "Stage IV - The Hollowing", "magic_damage": 1.5, "sense_spirits": 24, "dark_vuln": 1.75, "vision_chance": 0.01, "leech": 0.2, "price_mult": 1.6, "undead_kinship": 0.6, "fear_immune": true, "max_hp_mult": 0.9,
+     "effects": ["+ Overwhelming magical damage", "+ Your blows drink deeply", "+ Fear has no hold on you", "- Your body is failing (-10% max HP)", "- Constant visions", "- Ashwick will barely trade with you"],
+     "enter_text": ["You understand, now, why Aldren could never take it off.", "", "+ Overwhelming magical power", "+ Your blows drink deeply", "+ Nothing frightens you any more", "- Your body is failing", "- The visions do not stop", "- Garrick and Fenwick will not trade with you", "", "If you face the king like this, the crown will choose you."]}
+  ],
+  "visions": [
+    "For a moment, the walls are made of faces.",
+    "You hear the bells of Eldrath, very close.",
+    "Someone whispers your name from inside your own mouth.",
+    "Your shadow turns its head before you do.",
+    "You see the throne room. You are sitting on the throne.",
+    "Your hands are covered in names. You blink, and they are gone.",
+    "A child in Ashwick looks up at a black sky. You feel her looking.",
+    "The floor opens like an eye. Then it is only floor.",
+    "You remember a winter you never lived through.",
+    "A crown settles on your head. It is very light."
+  ],
+  "gain_msgs": [
+    "You feel something cold take root in you.",
+    "The darkness settles a little deeper into your bones.",
+    "Far away, a bell rings once.",
+    "You feel stronger, and less like yourself."
+  ],
+  "consumed": [
+    "The bell is ringing inside you now, and it does not stop.",
+    "",
+    "You do not fall. You simply stop being the one who is standing.",
+    "Something else straightens your back, settles your hands,",
+    "and turns your face toward the throne.",
+    "",
+    "Far above, in Ashwick, the dead get up out of their graves",
+    "and begin, slowly, to walk toward the mountain.",
+    "",
+    "The Hollow Crown has a new servant."
+  ],
+  "effect_end": {
+    "bless": "The prayer has expired.",
+    "shield": "Your mystic shield crumbles away.",
+    "hero": "The heroism wears off.",
+    "haste": "You feel yourself slow down.",
+    "slow": "You feel yourself speed up.",
+    "see_invis": "Your eyes feel less sensitive.",
+    "resist_fire": "You feel less resistant to fire.",
+    "resist_cold": "You feel less resistant to cold.",
+    "resist_poison": "You feel less resistant to poison.",
+    "resist_dark": "The dark draws close again.",
+    "resist_elec": "You feel less resistant to lightning.",
+    "bear_form": "You return to your own shape.",
+    "poison": "You are no longer poisoned.",
+    "confused": "You feel less confused now.",
+    "afraid": "You feel bolder now.",
+    "paralyzed": "You can move again."
+  }
+}
